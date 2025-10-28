@@ -1,0 +1,630 @@
+-- Merging decision tree log ---
+manifest
+ADDED from /home/vicente/AndroidStudioProjects/sistema-control-casa/app/src/main/AndroidManifest.xml:2:1-27:12
+INJECTED from /home/vicente/AndroidStudioProjects/sistema-control-casa/app/src/main/AndroidManifest.xml:2:1-27:12
+INJECTED from /home/vicente/AndroidStudioProjects/sistema-control-casa/app/src/main/AndroidManifest.xml:2:1-27:12
+INJECTED from /home/vicente/AndroidStudioProjects/sistema-control-casa/app/src/main/AndroidManifest.xml:2:1-27:12
+MERGED from [androidx.navigation:navigation-common-android:2.9.5] /home/vicente/.gradle/caches/8.13/transforms/b3e0071080bace81c2e18ad2b339bd79/transformed/navigation-common-release/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.navigation:navigation-runtime-android:2.9.5] /home/vicente/.gradle/caches/8.13/transforms/442bd9facd5017c6413eeff56ddd2109/transformed/navigation-runtime-release/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.navigation:navigation-runtime-ktx:2.9.5] /home/vicente/.gradle/caches/8.13/transforms/f24b834476a53e4a94fe3e288225463c/transformed/navigation-runtime-ktx-2.9.5/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.navigation:navigation-compose-android:2.9.5] /home/vicente/.gradle/caches/8.13/transforms/8c2635ffe2db0506bdaf210308a6e185/transformed/navigation-compose-release/AndroidManifest.xml:2:1-7:12
+MERGED from [com.google.firebase:firebase-auth:24.0.1] /home/vicente/.gradle/caches/8.13/transforms/36ac8d30901a2ab5d608e8ccf621d408/transformed/firebase-auth-24.0.1/AndroidManifest.xml:17:1-75:12
+MERGED from [androidx.credentials:credentials:1.2.0-rc01] /home/vicente/.gradle/caches/8.13/transforms/f35a16252426a4a342f12a156afdccf7/transformed/credentials-1.2.0-rc01/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.credentials:credentials-play-services-auth:1.2.0-rc01] /home/vicente/.gradle/caches/8.13/transforms/2b78142ec085441a46c30e36005db826/transformed/credentials-play-services-auth-1.2.0-rc01/AndroidManifest.xml:17:1-44:12
+MERGED from [com.google.android.gms:play-services-auth:20.7.0] /home/vicente/.gradle/caches/8.13/transforms/9e763d4ad36dbb398411850dc3a64cb8/transformed/play-services-auth-20.7.0/AndroidManifest.xml:17:1-40:12
+MERGED from [com.google.android.gms:play-services-auth-api-phone:18.0.2] /home/vicente/.gradle/caches/8.13/transforms/9bb94fa81c225871e37411f5ec89d74c/transformed/play-services-auth-api-phone-18.0.2/AndroidManifest.xml:2:1-7:12
+MERGED from [com.google.android.recaptcha:recaptcha:18.6.1] /home/vicente/.gradle/caches/8.13/transforms/a05b621f39eeef7c81e7c0796dc1b757/transformed/recaptcha-18.6.1/AndroidManifest.xml:2:1-11:12
+MERGED from [com.google.android.play:integrity:1.3.0] /home/vicente/.gradle/caches/8.13/transforms/a30a012e505d6059698dc22c05c1d9df/transformed/integrity-1.3.0/AndroidManifest.xml:2:1-7:12
+MERGED from [com.google.firebase:firebase-appcheck-interop:17.0.0] /home/vicente/.gradle/caches/8.13/transforms/11f7505464f5f2d4982b347e7951f4ca/transformed/firebase-appcheck-interop-17.0.0/AndroidManifest.xml:15:1-25:12
+MERGED from [com.google.firebase:firebase-auth-interop:20.0.0] /home/vicente/.gradle/caches/8.13/transforms/47cc2bd0de4a2548f7f16ed91ab3eaa7/transformed/firebase-auth-interop-20.0.0/AndroidManifest.xml:2:1-10:12
+MERGED from [com.google.firebase:firebase-common:21.0.0] /home/vicente/.gradle/caches/8.13/transforms/fd43a1941da1822fe2cf08179ae756c2/transformed/firebase-common-21.0.0/AndroidManifest.xml:15:1-41:12
+MERGED from [com.google.android.gms:play-services-fido:20.1.0] /home/vicente/.gradle/caches/8.13/transforms/c55bc077b0bb0a288d2166408b391943/transformed/play-services-fido-20.1.0/AndroidManifest.xml:2:1-10:12
+MERGED from [com.google.android.gms:play-services-auth-base:18.0.4] /home/vicente/.gradle/caches/8.13/transforms/1bf51c692983407b70a518ff8f821b0b/transformed/play-services-auth-base-18.0.4/AndroidManifest.xml:2:1-7:12
+MERGED from [com.google.android.gms:play-services-base:18.0.1] /home/vicente/.gradle/caches/8.13/transforms/57bbd10e0f51b826ac7a42c48614e6cf/transformed/play-services-base-18.0.1/AndroidManifest.xml:16:1-24:12
+MERGED from [androidx.browser:browser:1.4.0] /home/vicente/.gradle/caches/8.13/transforms/fb07e4b36832e65475e9401b093909f8/transformed/browser-1.4.0/AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.viewpager:viewpager:1.0.0] /home/vicente/.gradle/caches/8.13/transforms/fdc3e41aa738c82a43b6eb86bb5f8481/transformed/viewpager-1.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.loader:loader:1.0.0] /home/vicente/.gradle/caches/8.13/transforms/19fc5c5273c20d376679accd5032e123/transformed/loader-1.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.customview:customview:1.0.0] /home/vicente/.gradle/caches/8.13/transforms/60cd9a3742308045b9d127142f3dcd37/transformed/customview-1.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.compose.material3:material3-android:1.3.0] /home/vicente/.gradle/caches/8.13/transforms/89677c71478cdbfc2b6f4b6aa9ffc922/transformed/material3-release/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.activity:activity-ktx:1.11.0] /home/vicente/.gradle/caches/8.13/transforms/ca33f30e4e07b11ab0e30b9731b3eefd/transformed/activity-ktx-1.11.0/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.ui:ui-tooling-data-android:1.9.0] /home/vicente/.gradle/caches/8.13/transforms/996f966953655175849b3ff77aaaafc9/transformed/ui-tooling-data/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.ui:ui-tooling-preview-android:1.9.0] /home/vicente/.gradle/caches/8.13/transforms/19a9829a91e0d8c217697a7018a1f62d/transformed/ui-tooling-preview/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.compose.ui:ui-tooling-android:1.9.0] /home/vicente/.gradle/caches/8.13/transforms/35e1a6687e4bf8ce5e446632d44807b7/transformed/ui-tooling/AndroidManifest.xml:17:1-28:12
+MERGED from [androidx.compose.material:material-android:1.7.0] /home/vicente/.gradle/caches/8.13/transforms/a2a9cf70c8080dd44dbb2914f6dff769/transformed/material-release/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.material:material-ripple-android:1.7.0] /home/vicente/.gradle/caches/8.13/transforms/844c08ddcf874176f94d610cc380748b/transformed/material-ripple-release/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.foundation:foundation-android:1.9.0] /home/vicente/.gradle/caches/8.13/transforms/d2f79a2b77aa43a10b2343436527fb33/transformed/foundation-release/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.foundation:foundation-layout-android:1.9.0] /home/vicente/.gradle/caches/8.13/transforms/bb49fc5bf0fac1c60b8cd0d147b17e3f/transformed/foundation-layout/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.animation:animation-core-android:1.9.0] /home/vicente/.gradle/caches/8.13/transforms/2c9559508c4d088dbcab00d7a0f2857d/transformed/animation-core/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.animation:animation-android:1.9.0] /home/vicente/.gradle/caches/8.13/transforms/f663ca38edd059d9d22643195e91eb56/transformed/animation/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.ui:ui-util-android:1.9.0] /home/vicente/.gradle/caches/8.13/transforms/3f4ae161cf2ce2fb1629f1dc8af051c7/transformed/ui-util/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.ui:ui-unit-android:1.9.0] /home/vicente/.gradle/caches/8.13/transforms/266c906d32f0c9810bf9c6d14ebc0135/transformed/ui-unit/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.ui:ui-graphics-android:1.9.0] /home/vicente/.gradle/caches/8.13/transforms/18a78f445be3504a2bfd39b8fd4ae8cb/transformed/ui-graphics-release/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.ui:ui-geometry-android:1.9.0] /home/vicente/.gradle/caches/8.13/transforms/9e59d68745e778ac45637bbf46605b2f/transformed/ui-geometry/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.ui:ui-test-manifest:1.9.0] /home/vicente/.gradle/caches/8.13/transforms/cd5c9c6263bca8b73aa275810326f9f8/transformed/ui-test-manifest-1.9.0/AndroidManifest.xml:17:1-29:12
+MERGED from [androidx.compose.ui:ui-text-android:1.9.0] /home/vicente/.gradle/caches/8.13/transforms/3d3ac573e3b29464723248776d20a2df/transformed/ui-text/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.emoji2:emoji2:1.4.0] /home/vicente/.gradle/caches/8.13/transforms/6f01e1f788047db3f7697ba62e285cce/transformed/emoji2-1.4.0/AndroidManifest.xml:17:1-35:12
+MERGED from [androidx.lifecycle:lifecycle-process:2.9.4] /home/vicente/.gradle/caches/8.13/transforms/48a3cd8b41e97728b92d690428c23669/transformed/lifecycle-process-2.9.4/AndroidManifest.xml:17:1-35:12
+MERGED from [androidx.lifecycle:lifecycle-livedata-core-ktx:2.9.4] /home/vicente/.gradle/caches/8.13/transforms/8530cafb3335c2851dc4b63703b80c22/transformed/lifecycle-livedata-core-ktx-2.9.4/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.lifecycle:lifecycle-livedata-core:2.9.4] /home/vicente/.gradle/caches/8.13/transforms/9d8e783dabd7dd23620cf835d5d6ecf6/transformed/lifecycle-livedata-core-2.9.4/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-livedata:2.9.4] /home/vicente/.gradle/caches/8.13/transforms/1c38ffb365e4a245166ff6c545e5c7a1/transformed/lifecycle-livedata-2.9.4/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-ktx:2.9.4] /home/vicente/.gradle/caches/8.13/transforms/94ec658910119c7dca63d8201c826ae2/transformed/lifecycle-viewmodel-ktx-2.9.4/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.savedstate:savedstate-ktx:1.3.1] /home/vicente/.gradle/caches/8.13/transforms/fa6d3cff5802396dbc35b62139c9b5d9/transformed/savedstate-ktx-1.3.1/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.savedstate:savedstate-android:1.3.1] /home/vicente/.gradle/caches/8.13/transforms/71902cc2ba0ffe7d37b7493d3536fb79/transformed/savedstate-release/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.savedstate:savedstate-compose-android:1.3.1] /home/vicente/.gradle/caches/8.13/transforms/ff2b0032387f7a9206506c924d65df33/transformed/savedstate-compose-release/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.runtime:runtime-annotation-android:1.9.0] /home/vicente/.gradle/caches/8.13/transforms/5f914901acb2deaff764f07a4e46e5a3/transformed/runtime-annotation/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.runtime:runtime-android:1.9.0] /home/vicente/.gradle/caches/8.13/transforms/2d440b64289e68adb0020c49acbc785f/transformed/runtime/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.runtime:runtime-saveable-android:1.9.0] /home/vicente/.gradle/caches/8.13/transforms/d1539e76d350b35c29de195291392609/transformed/runtime-saveable/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.lifecycle:lifecycle-runtime-compose-android:2.9.4] /home/vicente/.gradle/caches/8.13/transforms/1ae4ddc92f05aad6c9ee60fc7c459ca8/transformed/lifecycle-runtime-compose-release/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-savedstate-android:2.9.4] /home/vicente/.gradle/caches/8.13/transforms/cca8bc1f9dbd2037968f8f067ece687e/transformed/lifecycle-viewmodel-savedstate-release/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-viewmodel:2.9.4] /home/vicente/.gradle/caches/8.13/transforms/89d98e9dd69c7bd3bd87fe8bda2a745e/transformed/lifecycle-viewmodel-2.9.4/AndroidManifest.xml:2:1-5:12
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-android:2.9.4] /home/vicente/.gradle/caches/8.13/transforms/97c58b296debfbf6c28c0b178d0790ae/transformed/lifecycle-viewmodel-release/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-compose-android:2.9.4] /home/vicente/.gradle/caches/8.13/transforms/6a7c20e0c8e35aadbe5fa9d1d5fed66c/transformed/lifecycle-viewmodel-compose-release/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.material:material-icons-core-android:1.7.0] /home/vicente/.gradle/caches/8.13/transforms/01aa6f9cbb04d0361bcd20a8be797b89/transformed/material-icons-core-release/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.ui:ui-android:1.9.0] /home/vicente/.gradle/caches/8.13/transforms/6e40f89b5a644ee9fc17b7b085af241e/transformed/ui-release/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.autofill:autofill:1.0.0] /home/vicente/.gradle/caches/8.13/transforms/8ba261c12d966428088b5357beb45896/transformed/autofill-1.0.0/AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.graphics:graphics-path:1.0.1] /home/vicente/.gradle/caches/8.13/transforms/10587d6bf7588a536ac7b98130bc6098/transformed/graphics-path-1.0.1/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.core:core:1.17.0] /home/vicente/.gradle/caches/8.13/transforms/a5091873b6d9861dbd519283a9962827/transformed/core-1.17.0/AndroidManifest.xml:17:1-30:12
+MERGED from [androidx.lifecycle:lifecycle-runtime-android:2.9.4] /home/vicente/.gradle/caches/8.13/transforms/a6ce0fa006f8a1c51463fbea1d0ae971/transformed/lifecycle-runtime-release/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-runtime-ktx-android:2.9.4] /home/vicente/.gradle/caches/8.13/transforms/d473c2b8e4ab1456ab0f9b2e28a89605/transformed/lifecycle-runtime-ktx/AndroidManifest.xml:2:1-7:12
+MERGED from [com.google.android.gms:play-services-tasks:18.2.0] /home/vicente/.gradle/caches/8.13/transforms/bb5d861e2e25acd56065d0396231edb1/transformed/play-services-tasks-18.2.0/AndroidManifest.xml:2:1-5:12
+MERGED from [com.google.android.gms:play-services-basement:18.4.0] /home/vicente/.gradle/caches/8.13/transforms/b9823eac00c8501aef9402c9cf871fe4/transformed/play-services-basement-18.4.0/AndroidManifest.xml:2:1-9:12
+MERGED from [androidx.fragment:fragment:1.1.0] /home/vicente/.gradle/caches/8.13/transforms/66852c2e48e7dfe5c1aebded6e0982fa/transformed/fragment-1.1.0/AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.activity:activity:1.11.0] /home/vicente/.gradle/caches/8.13/transforms/d7c4a0572124daf02d3737c47ebb84ed/transformed/activity-1.11.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.activity:activity-compose:1.11.0] /home/vicente/.gradle/caches/8.13/transforms/fc9e3503dbc435a3cf69711d7e4559c7/transformed/activity-compose-1.11.0/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.customview:customview-poolingcontainer:1.0.0] /home/vicente/.gradle/caches/8.13/transforms/f3fffdec20886ed415342004bd23d640/transformed/customview-poolingcontainer-1.0.0/AndroidManifest.xml:17:1-23:12
+MERGED from [androidx.core:core-ktx:1.17.0] /home/vicente/.gradle/caches/8.13/transforms/0b304794c7963ee5c46f13a4b388aead/transformed/core-ktx-1.17.0/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.annotation:annotation-experimental:1.4.1] /home/vicente/.gradle/caches/8.13/transforms/fefeb9afe8d87d6827cae7bea8f7ba56/transformed/annotation-experimental-1.4.1/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.core:core-viewtree:1.0.0] /home/vicente/.gradle/caches/8.13/transforms/2153082cea40156964907f3e7a920c02/transformed/core-viewtree-1.0.0/AndroidManifest.xml:2:1-7:12
+MERGED from [com.google.android.libraries.identity.googleid:googleid:1.1.0] /home/vicente/.gradle/caches/8.13/transforms/356d712dff53cdcd324755b51605ef5c/transformed/googleid-1.1.0/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.localbroadcastmanager:localbroadcastmanager:1.0.0] /home/vicente/.gradle/caches/8.13/transforms/10dfc37f9cb56541b92c4842f7d44cb3/transformed/localbroadcastmanager-1.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [com.google.firebase:firebase-components:18.0.0] /home/vicente/.gradle/caches/8.13/transforms/dc4c7dc4c59007a13b60c12926b26817/transformed/firebase-components-18.0.0/AndroidManifest.xml:15:1-20:12
+MERGED from [androidx.interpolator:interpolator:1.0.0] /home/vicente/.gradle/caches/8.13/transforms/14c97506ba47615e4d6c6e1d5976a4eb/transformed/interpolator-1.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.profileinstaller:profileinstaller:1.4.0] /home/vicente/.gradle/caches/8.13/transforms/c2d5729c6e05ffd7a6c1162def367898/transformed/profileinstaller-1.4.0/AndroidManifest.xml:17:1-55:12
+MERGED from [androidx.startup:startup-runtime:1.1.1] /home/vicente/.gradle/caches/8.13/transforms/8a6885f3ff0a866e667db94924085704/transformed/startup-runtime-1.1.1/AndroidManifest.xml:17:1-33:12
+MERGED from [androidx.tracing:tracing:1.2.0] /home/vicente/.gradle/caches/8.13/transforms/5d40aaacfbedff6f002758c9d125164e/transformed/tracing-1.2.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] /home/vicente/.gradle/caches/8.13/transforms/2a93fca44a0c3e6386397ee7eaf13584/transformed/versionedparcelable-1.1.1/AndroidManifest.xml:17:1-27:12
+MERGED from [androidx.arch.core:core-runtime:2.2.0] /home/vicente/.gradle/caches/8.13/transforms/957f28b847c8129fd4d44c9233c04823/transformed/core-runtime-2.2.0/AndroidManifest.xml:17:1-22:12
+MERGED from [com.google.android.play:core-common:2.0.3] /home/vicente/.gradle/caches/8.13/transforms/b09add0c9cf47f2349aa4e9930d190e3/transformed/core-common-2.0.3/AndroidManifest.xml:2:1-21:12
+	package
+		INJECTED from /home/vicente/AndroidStudioProjects/sistema-control-casa/app/src/main/AndroidManifest.xml
+	android:versionName
+		INJECTED from /home/vicente/AndroidStudioProjects/sistema-control-casa/app/src/main/AndroidManifest.xml
+	xmlns:tools
+		ADDED from /home/vicente/AndroidStudioProjects/sistema-control-casa/app/src/main/AndroidManifest.xml:3:5-51
+	android:versionCode
+		INJECTED from /home/vicente/AndroidStudioProjects/sistema-control-casa/app/src/main/AndroidManifest.xml
+	xmlns:android
+		ADDED from /home/vicente/AndroidStudioProjects/sistema-control-casa/app/src/main/AndroidManifest.xml:2:11-69
+application
+ADDED from /home/vicente/AndroidStudioProjects/sistema-control-casa/app/src/main/AndroidManifest.xml:5:5-25:19
+INJECTED from /home/vicente/AndroidStudioProjects/sistema-control-casa/app/src/main/AndroidManifest.xml:5:5-25:19
+MERGED from [com.google.firebase:firebase-auth:24.0.1] /home/vicente/.gradle/caches/8.13/transforms/36ac8d30901a2ab5d608e8ccf621d408/transformed/firebase-auth-24.0.1/AndroidManifest.xml:28:5-73:19
+MERGED from [com.google.firebase:firebase-auth:24.0.1] /home/vicente/.gradle/caches/8.13/transforms/36ac8d30901a2ab5d608e8ccf621d408/transformed/firebase-auth-24.0.1/AndroidManifest.xml:28:5-73:19
+MERGED from [androidx.credentials:credentials-play-services-auth:1.2.0-rc01] /home/vicente/.gradle/caches/8.13/transforms/2b78142ec085441a46c30e36005db826/transformed/credentials-play-services-auth-1.2.0-rc01/AndroidManifest.xml:23:5-42:19
+MERGED from [androidx.credentials:credentials-play-services-auth:1.2.0-rc01] /home/vicente/.gradle/caches/8.13/transforms/2b78142ec085441a46c30e36005db826/transformed/credentials-play-services-auth-1.2.0-rc01/AndroidManifest.xml:23:5-42:19
+MERGED from [com.google.android.gms:play-services-auth:20.7.0] /home/vicente/.gradle/caches/8.13/transforms/9e763d4ad36dbb398411850dc3a64cb8/transformed/play-services-auth-20.7.0/AndroidManifest.xml:22:5-38:19
+MERGED from [com.google.android.gms:play-services-auth:20.7.0] /home/vicente/.gradle/caches/8.13/transforms/9e763d4ad36dbb398411850dc3a64cb8/transformed/play-services-auth-20.7.0/AndroidManifest.xml:22:5-38:19
+MERGED from [com.google.android.play:integrity:1.3.0] /home/vicente/.gradle/caches/8.13/transforms/a30a012e505d6059698dc22c05c1d9df/transformed/integrity-1.3.0/AndroidManifest.xml:5:5-6:19
+MERGED from [com.google.android.play:integrity:1.3.0] /home/vicente/.gradle/caches/8.13/transforms/a30a012e505d6059698dc22c05c1d9df/transformed/integrity-1.3.0/AndroidManifest.xml:5:5-6:19
+MERGED from [com.google.firebase:firebase-appcheck-interop:17.0.0] /home/vicente/.gradle/caches/8.13/transforms/11f7505464f5f2d4982b347e7951f4ca/transformed/firebase-appcheck-interop-17.0.0/AndroidManifest.xml:23:5-20
+MERGED from [com.google.firebase:firebase-appcheck-interop:17.0.0] /home/vicente/.gradle/caches/8.13/transforms/11f7505464f5f2d4982b347e7951f4ca/transformed/firebase-appcheck-interop-17.0.0/AndroidManifest.xml:23:5-20
+MERGED from [com.google.firebase:firebase-auth-interop:20.0.0] /home/vicente/.gradle/caches/8.13/transforms/47cc2bd0de4a2548f7f16ed91ab3eaa7/transformed/firebase-auth-interop-20.0.0/AndroidManifest.xml:7:5-8:19
+MERGED from [com.google.firebase:firebase-auth-interop:20.0.0] /home/vicente/.gradle/caches/8.13/transforms/47cc2bd0de4a2548f7f16ed91ab3eaa7/transformed/firebase-auth-interop-20.0.0/AndroidManifest.xml:7:5-8:19
+MERGED from [com.google.firebase:firebase-common:21.0.0] /home/vicente/.gradle/caches/8.13/transforms/fd43a1941da1822fe2cf08179ae756c2/transformed/firebase-common-21.0.0/AndroidManifest.xml:22:5-39:19
+MERGED from [com.google.firebase:firebase-common:21.0.0] /home/vicente/.gradle/caches/8.13/transforms/fd43a1941da1822fe2cf08179ae756c2/transformed/firebase-common-21.0.0/AndroidManifest.xml:22:5-39:19
+MERGED from [com.google.android.gms:play-services-fido:20.1.0] /home/vicente/.gradle/caches/8.13/transforms/c55bc077b0bb0a288d2166408b391943/transformed/play-services-fido-20.1.0/AndroidManifest.xml:7:5-8:19
+MERGED from [com.google.android.gms:play-services-fido:20.1.0] /home/vicente/.gradle/caches/8.13/transforms/c55bc077b0bb0a288d2166408b391943/transformed/play-services-fido-20.1.0/AndroidManifest.xml:7:5-8:19
+MERGED from [com.google.android.gms:play-services-base:18.0.1] /home/vicente/.gradle/caches/8.13/transforms/57bbd10e0f51b826ac7a42c48614e6cf/transformed/play-services-base-18.0.1/AndroidManifest.xml:19:5-23:19
+MERGED from [com.google.android.gms:play-services-base:18.0.1] /home/vicente/.gradle/caches/8.13/transforms/57bbd10e0f51b826ac7a42c48614e6cf/transformed/play-services-base-18.0.1/AndroidManifest.xml:19:5-23:19
+MERGED from [androidx.compose.ui:ui-tooling-android:1.9.0] /home/vicente/.gradle/caches/8.13/transforms/35e1a6687e4bf8ce5e446632d44807b7/transformed/ui-tooling/AndroidManifest.xml:22:5-26:19
+MERGED from [androidx.compose.ui:ui-tooling-android:1.9.0] /home/vicente/.gradle/caches/8.13/transforms/35e1a6687e4bf8ce5e446632d44807b7/transformed/ui-tooling/AndroidManifest.xml:22:5-26:19
+MERGED from [androidx.compose.ui:ui-test-manifest:1.9.0] /home/vicente/.gradle/caches/8.13/transforms/cd5c9c6263bca8b73aa275810326f9f8/transformed/ui-test-manifest-1.9.0/AndroidManifest.xml:22:5-27:19
+MERGED from [androidx.compose.ui:ui-test-manifest:1.9.0] /home/vicente/.gradle/caches/8.13/transforms/cd5c9c6263bca8b73aa275810326f9f8/transformed/ui-test-manifest-1.9.0/AndroidManifest.xml:22:5-27:19
+MERGED from [androidx.emoji2:emoji2:1.4.0] /home/vicente/.gradle/caches/8.13/transforms/6f01e1f788047db3f7697ba62e285cce/transformed/emoji2-1.4.0/AndroidManifest.xml:23:5-33:19
+MERGED from [androidx.emoji2:emoji2:1.4.0] /home/vicente/.gradle/caches/8.13/transforms/6f01e1f788047db3f7697ba62e285cce/transformed/emoji2-1.4.0/AndroidManifest.xml:23:5-33:19
+MERGED from [androidx.lifecycle:lifecycle-process:2.9.4] /home/vicente/.gradle/caches/8.13/transforms/48a3cd8b41e97728b92d690428c23669/transformed/lifecycle-process-2.9.4/AndroidManifest.xml:23:5-33:19
+MERGED from [androidx.lifecycle:lifecycle-process:2.9.4] /home/vicente/.gradle/caches/8.13/transforms/48a3cd8b41e97728b92d690428c23669/transformed/lifecycle-process-2.9.4/AndroidManifest.xml:23:5-33:19
+MERGED from [androidx.core:core:1.17.0] /home/vicente/.gradle/caches/8.13/transforms/a5091873b6d9861dbd519283a9962827/transformed/core-1.17.0/AndroidManifest.xml:28:5-89
+MERGED from [androidx.core:core:1.17.0] /home/vicente/.gradle/caches/8.13/transforms/a5091873b6d9861dbd519283a9962827/transformed/core-1.17.0/AndroidManifest.xml:28:5-89
+MERGED from [com.google.android.gms:play-services-tasks:18.2.0] /home/vicente/.gradle/caches/8.13/transforms/bb5d861e2e25acd56065d0396231edb1/transformed/play-services-tasks-18.2.0/AndroidManifest.xml:4:5-20
+MERGED from [com.google.android.gms:play-services-tasks:18.2.0] /home/vicente/.gradle/caches/8.13/transforms/bb5d861e2e25acd56065d0396231edb1/transformed/play-services-tasks-18.2.0/AndroidManifest.xml:4:5-20
+MERGED from [com.google.android.gms:play-services-basement:18.4.0] /home/vicente/.gradle/caches/8.13/transforms/b9823eac00c8501aef9402c9cf871fe4/transformed/play-services-basement-18.4.0/AndroidManifest.xml:5:5-7:19
+MERGED from [com.google.android.gms:play-services-basement:18.4.0] /home/vicente/.gradle/caches/8.13/transforms/b9823eac00c8501aef9402c9cf871fe4/transformed/play-services-basement-18.4.0/AndroidManifest.xml:5:5-7:19
+MERGED from [androidx.profileinstaller:profileinstaller:1.4.0] /home/vicente/.gradle/caches/8.13/transforms/c2d5729c6e05ffd7a6c1162def367898/transformed/profileinstaller-1.4.0/AndroidManifest.xml:23:5-53:19
+MERGED from [androidx.profileinstaller:profileinstaller:1.4.0] /home/vicente/.gradle/caches/8.13/transforms/c2d5729c6e05ffd7a6c1162def367898/transformed/profileinstaller-1.4.0/AndroidManifest.xml:23:5-53:19
+MERGED from [androidx.startup:startup-runtime:1.1.1] /home/vicente/.gradle/caches/8.13/transforms/8a6885f3ff0a866e667db94924085704/transformed/startup-runtime-1.1.1/AndroidManifest.xml:25:5-31:19
+MERGED from [androidx.startup:startup-runtime:1.1.1] /home/vicente/.gradle/caches/8.13/transforms/8a6885f3ff0a866e667db94924085704/transformed/startup-runtime-1.1.1/AndroidManifest.xml:25:5-31:19
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] /home/vicente/.gradle/caches/8.13/transforms/2a93fca44a0c3e6386397ee7eaf13584/transformed/versionedparcelable-1.1.1/AndroidManifest.xml:24:5-25:19
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] /home/vicente/.gradle/caches/8.13/transforms/2a93fca44a0c3e6386397ee7eaf13584/transformed/versionedparcelable-1.1.1/AndroidManifest.xml:24:5-25:19
+MERGED from [com.google.android.play:core-common:2.0.3] /home/vicente/.gradle/caches/8.13/transforms/b09add0c9cf47f2349aa4e9930d190e3/transformed/core-common-2.0.3/AndroidManifest.xml:11:5-19:19
+MERGED from [com.google.android.play:core-common:2.0.3] /home/vicente/.gradle/caches/8.13/transforms/b09add0c9cf47f2349aa4e9930d190e3/transformed/core-common-2.0.3/AndroidManifest.xml:11:5-19:19
+	android:extractNativeLibs
+		INJECTED from /home/vicente/AndroidStudioProjects/sistema-control-casa/app/src/main/AndroidManifest.xml
+	android:appComponentFactory
+		ADDED from [androidx.core:core:1.17.0] /home/vicente/.gradle/caches/8.13/transforms/a5091873b6d9861dbd519283a9962827/transformed/core-1.17.0/AndroidManifest.xml:28:18-86
+	android:supportsRtl
+		ADDED from /home/vicente/AndroidStudioProjects/sistema-control-casa/app/src/main/AndroidManifest.xml:12:9-35
+	android:label
+		ADDED from /home/vicente/AndroidStudioProjects/sistema-control-casa/app/src/main/AndroidManifest.xml:10:9-41
+	android:fullBackupContent
+		ADDED from /home/vicente/AndroidStudioProjects/sistema-control-casa/app/src/main/AndroidManifest.xml:8:9-54
+	android:roundIcon
+		ADDED from /home/vicente/AndroidStudioProjects/sistema-control-casa/app/src/main/AndroidManifest.xml:11:9-54
+	android:icon
+		ADDED from /home/vicente/AndroidStudioProjects/sistema-control-casa/app/src/main/AndroidManifest.xml:9:9-43
+	android:allowBackup
+		ADDED from /home/vicente/AndroidStudioProjects/sistema-control-casa/app/src/main/AndroidManifest.xml:6:9-35
+	android:theme
+		ADDED from /home/vicente/AndroidStudioProjects/sistema-control-casa/app/src/main/AndroidManifest.xml:13:9-44
+	android:dataExtractionRules
+		ADDED from /home/vicente/AndroidStudioProjects/sistema-control-casa/app/src/main/AndroidManifest.xml:7:9-65
+activity#com.example.prueba.MainActivity
+ADDED from /home/vicente/AndroidStudioProjects/sistema-control-casa/app/src/main/AndroidManifest.xml:14:9-24:20
+	android:label
+		ADDED from /home/vicente/AndroidStudioProjects/sistema-control-casa/app/src/main/AndroidManifest.xml:17:13-45
+	android:exported
+		ADDED from /home/vicente/AndroidStudioProjects/sistema-control-casa/app/src/main/AndroidManifest.xml:16:13-36
+	android:theme
+		ADDED from /home/vicente/AndroidStudioProjects/sistema-control-casa/app/src/main/AndroidManifest.xml:18:13-48
+	android:name
+		ADDED from /home/vicente/AndroidStudioProjects/sistema-control-casa/app/src/main/AndroidManifest.xml:15:13-41
+intent-filter#action:name:android.intent.action.MAIN+category:name:android.intent.category.LAUNCHER
+ADDED from /home/vicente/AndroidStudioProjects/sistema-control-casa/app/src/main/AndroidManifest.xml:19:13-23:29
+action#android.intent.action.MAIN
+ADDED from /home/vicente/AndroidStudioProjects/sistema-control-casa/app/src/main/AndroidManifest.xml:20:17-69
+	android:name
+		ADDED from /home/vicente/AndroidStudioProjects/sistema-control-casa/app/src/main/AndroidManifest.xml:20:25-66
+category#android.intent.category.LAUNCHER
+ADDED from /home/vicente/AndroidStudioProjects/sistema-control-casa/app/src/main/AndroidManifest.xml:22:17-77
+	android:name
+		ADDED from /home/vicente/AndroidStudioProjects/sistema-control-casa/app/src/main/AndroidManifest.xml:22:27-74
+uses-sdk
+INJECTED from /home/vicente/AndroidStudioProjects/sistema-control-casa/app/src/main/AndroidManifest.xml reason: use-sdk injection requested
+INJECTED from /home/vicente/AndroidStudioProjects/sistema-control-casa/app/src/main/AndroidManifest.xml
+INJECTED from /home/vicente/AndroidStudioProjects/sistema-control-casa/app/src/main/AndroidManifest.xml
+MERGED from [androidx.navigation:navigation-common-android:2.9.5] /home/vicente/.gradle/caches/8.13/transforms/b3e0071080bace81c2e18ad2b339bd79/transformed/navigation-common-release/AndroidManifest.xml:20:5-44
+MERGED from [androidx.navigation:navigation-common-android:2.9.5] /home/vicente/.gradle/caches/8.13/transforms/b3e0071080bace81c2e18ad2b339bd79/transformed/navigation-common-release/AndroidManifest.xml:20:5-44
+MERGED from [androidx.navigation:navigation-runtime-android:2.9.5] /home/vicente/.gradle/caches/8.13/transforms/442bd9facd5017c6413eeff56ddd2109/transformed/navigation-runtime-release/AndroidManifest.xml:20:5-44
+MERGED from [androidx.navigation:navigation-runtime-android:2.9.5] /home/vicente/.gradle/caches/8.13/transforms/442bd9facd5017c6413eeff56ddd2109/transformed/navigation-runtime-release/AndroidManifest.xml:20:5-44
+MERGED from [androidx.navigation:navigation-runtime-ktx:2.9.5] /home/vicente/.gradle/caches/8.13/transforms/f24b834476a53e4a94fe3e288225463c/transformed/navigation-runtime-ktx-2.9.5/AndroidManifest.xml:5:5-44
+MERGED from [androidx.navigation:navigation-runtime-ktx:2.9.5] /home/vicente/.gradle/caches/8.13/transforms/f24b834476a53e4a94fe3e288225463c/transformed/navigation-runtime-ktx-2.9.5/AndroidManifest.xml:5:5-44
+MERGED from [androidx.navigation:navigation-compose-android:2.9.5] /home/vicente/.gradle/caches/8.13/transforms/8c2635ffe2db0506bdaf210308a6e185/transformed/navigation-compose-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.navigation:navigation-compose-android:2.9.5] /home/vicente/.gradle/caches/8.13/transforms/8c2635ffe2db0506bdaf210308a6e185/transformed/navigation-compose-release/AndroidManifest.xml:5:5-44
+MERGED from [com.google.firebase:firebase-auth:24.0.1] /home/vicente/.gradle/caches/8.13/transforms/36ac8d30901a2ab5d608e8ccf621d408/transformed/firebase-auth-24.0.1/AndroidManifest.xml:21:5-23:151
+MERGED from [com.google.firebase:firebase-auth:24.0.1] /home/vicente/.gradle/caches/8.13/transforms/36ac8d30901a2ab5d608e8ccf621d408/transformed/firebase-auth-24.0.1/AndroidManifest.xml:21:5-23:151
+MERGED from [androidx.credentials:credentials:1.2.0-rc01] /home/vicente/.gradle/caches/8.13/transforms/f35a16252426a4a342f12a156afdccf7/transformed/credentials-1.2.0-rc01/AndroidManifest.xml:5:5-44
+MERGED from [androidx.credentials:credentials:1.2.0-rc01] /home/vicente/.gradle/caches/8.13/transforms/f35a16252426a4a342f12a156afdccf7/transformed/credentials-1.2.0-rc01/AndroidManifest.xml:5:5-44
+MERGED from [androidx.credentials:credentials-play-services-auth:1.2.0-rc01] /home/vicente/.gradle/caches/8.13/transforms/2b78142ec085441a46c30e36005db826/transformed/credentials-play-services-auth-1.2.0-rc01/AndroidManifest.xml:21:5-44
+MERGED from [androidx.credentials:credentials-play-services-auth:1.2.0-rc01] /home/vicente/.gradle/caches/8.13/transforms/2b78142ec085441a46c30e36005db826/transformed/credentials-play-services-auth-1.2.0-rc01/AndroidManifest.xml:21:5-44
+MERGED from [com.google.android.gms:play-services-auth:20.7.0] /home/vicente/.gradle/caches/8.13/transforms/9e763d4ad36dbb398411850dc3a64cb8/transformed/play-services-auth-20.7.0/AndroidManifest.xml:20:5-44
+MERGED from [com.google.android.gms:play-services-auth:20.7.0] /home/vicente/.gradle/caches/8.13/transforms/9e763d4ad36dbb398411850dc3a64cb8/transformed/play-services-auth-20.7.0/AndroidManifest.xml:20:5-44
+MERGED from [com.google.android.gms:play-services-auth-api-phone:18.0.2] /home/vicente/.gradle/caches/8.13/transforms/9bb94fa81c225871e37411f5ec89d74c/transformed/play-services-auth-api-phone-18.0.2/AndroidManifest.xml:5:5-44
+MERGED from [com.google.android.gms:play-services-auth-api-phone:18.0.2] /home/vicente/.gradle/caches/8.13/transforms/9bb94fa81c225871e37411f5ec89d74c/transformed/play-services-auth-api-phone-18.0.2/AndroidManifest.xml:5:5-44
+MERGED from [com.google.android.recaptcha:recaptcha:18.6.1] /home/vicente/.gradle/caches/8.13/transforms/a05b621f39eeef7c81e7c0796dc1b757/transformed/recaptcha-18.6.1/AndroidManifest.xml:5:5-44
+MERGED from [com.google.android.recaptcha:recaptcha:18.6.1] /home/vicente/.gradle/caches/8.13/transforms/a05b621f39eeef7c81e7c0796dc1b757/transformed/recaptcha-18.6.1/AndroidManifest.xml:5:5-44
+MERGED from [com.google.android.play:integrity:1.3.0] /home/vicente/.gradle/caches/8.13/transforms/a30a012e505d6059698dc22c05c1d9df/transformed/integrity-1.3.0/AndroidManifest.xml:4:5-44
+MERGED from [com.google.android.play:integrity:1.3.0] /home/vicente/.gradle/caches/8.13/transforms/a30a012e505d6059698dc22c05c1d9df/transformed/integrity-1.3.0/AndroidManifest.xml:4:5-44
+MERGED from [com.google.firebase:firebase-appcheck-interop:17.0.0] /home/vicente/.gradle/caches/8.13/transforms/11f7505464f5f2d4982b347e7951f4ca/transformed/firebase-appcheck-interop-17.0.0/AndroidManifest.xml:18:5-20:41
+MERGED from [com.google.firebase:firebase-appcheck-interop:17.0.0] /home/vicente/.gradle/caches/8.13/transforms/11f7505464f5f2d4982b347e7951f4ca/transformed/firebase-appcheck-interop-17.0.0/AndroidManifest.xml:18:5-20:41
+MERGED from [com.google.firebase:firebase-auth-interop:20.0.0] /home/vicente/.gradle/caches/8.13/transforms/47cc2bd0de4a2548f7f16ed91ab3eaa7/transformed/firebase-auth-interop-20.0.0/AndroidManifest.xml:5:5-44
+MERGED from [com.google.firebase:firebase-auth-interop:20.0.0] /home/vicente/.gradle/caches/8.13/transforms/47cc2bd0de4a2548f7f16ed91ab3eaa7/transformed/firebase-auth-interop-20.0.0/AndroidManifest.xml:5:5-44
+MERGED from [com.google.firebase:firebase-common:21.0.0] /home/vicente/.gradle/caches/8.13/transforms/fd43a1941da1822fe2cf08179ae756c2/transformed/firebase-common-21.0.0/AndroidManifest.xml:19:5-44
+MERGED from [com.google.firebase:firebase-common:21.0.0] /home/vicente/.gradle/caches/8.13/transforms/fd43a1941da1822fe2cf08179ae756c2/transformed/firebase-common-21.0.0/AndroidManifest.xml:19:5-44
+MERGED from [com.google.android.gms:play-services-fido:20.1.0] /home/vicente/.gradle/caches/8.13/transforms/c55bc077b0bb0a288d2166408b391943/transformed/play-services-fido-20.1.0/AndroidManifest.xml:5:5-44
+MERGED from [com.google.android.gms:play-services-fido:20.1.0] /home/vicente/.gradle/caches/8.13/transforms/c55bc077b0bb0a288d2166408b391943/transformed/play-services-fido-20.1.0/AndroidManifest.xml:5:5-44
+MERGED from [com.google.android.gms:play-services-auth-base:18.0.4] /home/vicente/.gradle/caches/8.13/transforms/1bf51c692983407b70a518ff8f821b0b/transformed/play-services-auth-base-18.0.4/AndroidManifest.xml:5:5-44
+MERGED from [com.google.android.gms:play-services-auth-base:18.0.4] /home/vicente/.gradle/caches/8.13/transforms/1bf51c692983407b70a518ff8f821b0b/transformed/play-services-auth-base-18.0.4/AndroidManifest.xml:5:5-44
+MERGED from [com.google.android.gms:play-services-base:18.0.1] /home/vicente/.gradle/caches/8.13/transforms/57bbd10e0f51b826ac7a42c48614e6cf/transformed/play-services-base-18.0.1/AndroidManifest.xml:18:5-43
+MERGED from [com.google.android.gms:play-services-base:18.0.1] /home/vicente/.gradle/caches/8.13/transforms/57bbd10e0f51b826ac7a42c48614e6cf/transformed/play-services-base-18.0.1/AndroidManifest.xml:18:5-43
+MERGED from [androidx.browser:browser:1.4.0] /home/vicente/.gradle/caches/8.13/transforms/fb07e4b36832e65475e9401b093909f8/transformed/browser-1.4.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.browser:browser:1.4.0] /home/vicente/.gradle/caches/8.13/transforms/fb07e4b36832e65475e9401b093909f8/transformed/browser-1.4.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.viewpager:viewpager:1.0.0] /home/vicente/.gradle/caches/8.13/transforms/fdc3e41aa738c82a43b6eb86bb5f8481/transformed/viewpager-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.viewpager:viewpager:1.0.0] /home/vicente/.gradle/caches/8.13/transforms/fdc3e41aa738c82a43b6eb86bb5f8481/transformed/viewpager-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.loader:loader:1.0.0] /home/vicente/.gradle/caches/8.13/transforms/19fc5c5273c20d376679accd5032e123/transformed/loader-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.loader:loader:1.0.0] /home/vicente/.gradle/caches/8.13/transforms/19fc5c5273c20d376679accd5032e123/transformed/loader-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.customview:customview:1.0.0] /home/vicente/.gradle/caches/8.13/transforms/60cd9a3742308045b9d127142f3dcd37/transformed/customview-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.customview:customview:1.0.0] /home/vicente/.gradle/caches/8.13/transforms/60cd9a3742308045b9d127142f3dcd37/transformed/customview-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.compose.material3:material3-android:1.3.0] /home/vicente/.gradle/caches/8.13/transforms/89677c71478cdbfc2b6f4b6aa9ffc922/transformed/material3-release/AndroidManifest.xml:20:5-44
+MERGED from [androidx.compose.material3:material3-android:1.3.0] /home/vicente/.gradle/caches/8.13/transforms/89677c71478cdbfc2b6f4b6aa9ffc922/transformed/material3-release/AndroidManifest.xml:20:5-44
+MERGED from [androidx.activity:activity-ktx:1.11.0] /home/vicente/.gradle/caches/8.13/transforms/ca33f30e4e07b11ab0e30b9731b3eefd/transformed/activity-ktx-1.11.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.activity:activity-ktx:1.11.0] /home/vicente/.gradle/caches/8.13/transforms/ca33f30e4e07b11ab0e30b9731b3eefd/transformed/activity-ktx-1.11.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-tooling-data-android:1.9.0] /home/vicente/.gradle/caches/8.13/transforms/996f966953655175849b3ff77aaaafc9/transformed/ui-tooling-data/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-tooling-data-android:1.9.0] /home/vicente/.gradle/caches/8.13/transforms/996f966953655175849b3ff77aaaafc9/transformed/ui-tooling-data/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-tooling-preview-android:1.9.0] /home/vicente/.gradle/caches/8.13/transforms/19a9829a91e0d8c217697a7018a1f62d/transformed/ui-tooling-preview/AndroidManifest.xml:20:5-44
+MERGED from [androidx.compose.ui:ui-tooling-preview-android:1.9.0] /home/vicente/.gradle/caches/8.13/transforms/19a9829a91e0d8c217697a7018a1f62d/transformed/ui-tooling-preview/AndroidManifest.xml:20:5-44
+MERGED from [androidx.compose.ui:ui-tooling-android:1.9.0] /home/vicente/.gradle/caches/8.13/transforms/35e1a6687e4bf8ce5e446632d44807b7/transformed/ui-tooling/AndroidManifest.xml:20:5-44
+MERGED from [androidx.compose.ui:ui-tooling-android:1.9.0] /home/vicente/.gradle/caches/8.13/transforms/35e1a6687e4bf8ce5e446632d44807b7/transformed/ui-tooling/AndroidManifest.xml:20:5-44
+MERGED from [androidx.compose.material:material-android:1.7.0] /home/vicente/.gradle/caches/8.13/transforms/a2a9cf70c8080dd44dbb2914f6dff769/transformed/material-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.material:material-android:1.7.0] /home/vicente/.gradle/caches/8.13/transforms/a2a9cf70c8080dd44dbb2914f6dff769/transformed/material-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.material:material-ripple-android:1.7.0] /home/vicente/.gradle/caches/8.13/transforms/844c08ddcf874176f94d610cc380748b/transformed/material-ripple-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.material:material-ripple-android:1.7.0] /home/vicente/.gradle/caches/8.13/transforms/844c08ddcf874176f94d610cc380748b/transformed/material-ripple-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.foundation:foundation-android:1.9.0] /home/vicente/.gradle/caches/8.13/transforms/d2f79a2b77aa43a10b2343436527fb33/transformed/foundation-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.foundation:foundation-android:1.9.0] /home/vicente/.gradle/caches/8.13/transforms/d2f79a2b77aa43a10b2343436527fb33/transformed/foundation-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.foundation:foundation-layout-android:1.9.0] /home/vicente/.gradle/caches/8.13/transforms/bb49fc5bf0fac1c60b8cd0d147b17e3f/transformed/foundation-layout/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.foundation:foundation-layout-android:1.9.0] /home/vicente/.gradle/caches/8.13/transforms/bb49fc5bf0fac1c60b8cd0d147b17e3f/transformed/foundation-layout/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.animation:animation-core-android:1.9.0] /home/vicente/.gradle/caches/8.13/transforms/2c9559508c4d088dbcab00d7a0f2857d/transformed/animation-core/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.animation:animation-core-android:1.9.0] /home/vicente/.gradle/caches/8.13/transforms/2c9559508c4d088dbcab00d7a0f2857d/transformed/animation-core/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.animation:animation-android:1.9.0] /home/vicente/.gradle/caches/8.13/transforms/f663ca38edd059d9d22643195e91eb56/transformed/animation/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.animation:animation-android:1.9.0] /home/vicente/.gradle/caches/8.13/transforms/f663ca38edd059d9d22643195e91eb56/transformed/animation/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-util-android:1.9.0] /home/vicente/.gradle/caches/8.13/transforms/3f4ae161cf2ce2fb1629f1dc8af051c7/transformed/ui-util/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-util-android:1.9.0] /home/vicente/.gradle/caches/8.13/transforms/3f4ae161cf2ce2fb1629f1dc8af051c7/transformed/ui-util/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-unit-android:1.9.0] /home/vicente/.gradle/caches/8.13/transforms/266c906d32f0c9810bf9c6d14ebc0135/transformed/ui-unit/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-unit-android:1.9.0] /home/vicente/.gradle/caches/8.13/transforms/266c906d32f0c9810bf9c6d14ebc0135/transformed/ui-unit/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-graphics-android:1.9.0] /home/vicente/.gradle/caches/8.13/transforms/18a78f445be3504a2bfd39b8fd4ae8cb/transformed/ui-graphics-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-graphics-android:1.9.0] /home/vicente/.gradle/caches/8.13/transforms/18a78f445be3504a2bfd39b8fd4ae8cb/transformed/ui-graphics-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-geometry-android:1.9.0] /home/vicente/.gradle/caches/8.13/transforms/9e59d68745e778ac45637bbf46605b2f/transformed/ui-geometry/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-geometry-android:1.9.0] /home/vicente/.gradle/caches/8.13/transforms/9e59d68745e778ac45637bbf46605b2f/transformed/ui-geometry/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-test-manifest:1.9.0] /home/vicente/.gradle/caches/8.13/transforms/cd5c9c6263bca8b73aa275810326f9f8/transformed/ui-test-manifest-1.9.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.compose.ui:ui-test-manifest:1.9.0] /home/vicente/.gradle/caches/8.13/transforms/cd5c9c6263bca8b73aa275810326f9f8/transformed/ui-test-manifest-1.9.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.compose.ui:ui-text-android:1.9.0] /home/vicente/.gradle/caches/8.13/transforms/3d3ac573e3b29464723248776d20a2df/transformed/ui-text/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-text-android:1.9.0] /home/vicente/.gradle/caches/8.13/transforms/3d3ac573e3b29464723248776d20a2df/transformed/ui-text/AndroidManifest.xml:5:5-44
+MERGED from [androidx.emoji2:emoji2:1.4.0] /home/vicente/.gradle/caches/8.13/transforms/6f01e1f788047db3f7697ba62e285cce/transformed/emoji2-1.4.0/AndroidManifest.xml:21:5-44
+MERGED from [androidx.emoji2:emoji2:1.4.0] /home/vicente/.gradle/caches/8.13/transforms/6f01e1f788047db3f7697ba62e285cce/transformed/emoji2-1.4.0/AndroidManifest.xml:21:5-44
+MERGED from [androidx.lifecycle:lifecycle-process:2.9.4] /home/vicente/.gradle/caches/8.13/transforms/48a3cd8b41e97728b92d690428c23669/transformed/lifecycle-process-2.9.4/AndroidManifest.xml:21:5-44
+MERGED from [androidx.lifecycle:lifecycle-process:2.9.4] /home/vicente/.gradle/caches/8.13/transforms/48a3cd8b41e97728b92d690428c23669/transformed/lifecycle-process-2.9.4/AndroidManifest.xml:21:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata-core-ktx:2.9.4] /home/vicente/.gradle/caches/8.13/transforms/8530cafb3335c2851dc4b63703b80c22/transformed/lifecycle-livedata-core-ktx-2.9.4/AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata-core-ktx:2.9.4] /home/vicente/.gradle/caches/8.13/transforms/8530cafb3335c2851dc4b63703b80c22/transformed/lifecycle-livedata-core-ktx-2.9.4/AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata-core:2.9.4] /home/vicente/.gradle/caches/8.13/transforms/9d8e783dabd7dd23620cf835d5d6ecf6/transformed/lifecycle-livedata-core-2.9.4/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata-core:2.9.4] /home/vicente/.gradle/caches/8.13/transforms/9d8e783dabd7dd23620cf835d5d6ecf6/transformed/lifecycle-livedata-core-2.9.4/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata:2.9.4] /home/vicente/.gradle/caches/8.13/transforms/1c38ffb365e4a245166ff6c545e5c7a1/transformed/lifecycle-livedata-2.9.4/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata:2.9.4] /home/vicente/.gradle/caches/8.13/transforms/1c38ffb365e4a245166ff6c545e5c7a1/transformed/lifecycle-livedata-2.9.4/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-ktx:2.9.4] /home/vicente/.gradle/caches/8.13/transforms/94ec658910119c7dca63d8201c826ae2/transformed/lifecycle-viewmodel-ktx-2.9.4/AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-ktx:2.9.4] /home/vicente/.gradle/caches/8.13/transforms/94ec658910119c7dca63d8201c826ae2/transformed/lifecycle-viewmodel-ktx-2.9.4/AndroidManifest.xml:5:5-44
+MERGED from [androidx.savedstate:savedstate-ktx:1.3.1] /home/vicente/.gradle/caches/8.13/transforms/fa6d3cff5802396dbc35b62139c9b5d9/transformed/savedstate-ktx-1.3.1/AndroidManifest.xml:5:5-44
+MERGED from [androidx.savedstate:savedstate-ktx:1.3.1] /home/vicente/.gradle/caches/8.13/transforms/fa6d3cff5802396dbc35b62139c9b5d9/transformed/savedstate-ktx-1.3.1/AndroidManifest.xml:5:5-44
+MERGED from [androidx.savedstate:savedstate-android:1.3.1] /home/vicente/.gradle/caches/8.13/transforms/71902cc2ba0ffe7d37b7493d3536fb79/transformed/savedstate-release/AndroidManifest.xml:20:5-44
+MERGED from [androidx.savedstate:savedstate-android:1.3.1] /home/vicente/.gradle/caches/8.13/transforms/71902cc2ba0ffe7d37b7493d3536fb79/transformed/savedstate-release/AndroidManifest.xml:20:5-44
+MERGED from [androidx.savedstate:savedstate-compose-android:1.3.1] /home/vicente/.gradle/caches/8.13/transforms/ff2b0032387f7a9206506c924d65df33/transformed/savedstate-compose-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.savedstate:savedstate-compose-android:1.3.1] /home/vicente/.gradle/caches/8.13/transforms/ff2b0032387f7a9206506c924d65df33/transformed/savedstate-compose-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.runtime:runtime-annotation-android:1.9.0] /home/vicente/.gradle/caches/8.13/transforms/5f914901acb2deaff764f07a4e46e5a3/transformed/runtime-annotation/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.runtime:runtime-annotation-android:1.9.0] /home/vicente/.gradle/caches/8.13/transforms/5f914901acb2deaff764f07a4e46e5a3/transformed/runtime-annotation/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.runtime:runtime-android:1.9.0] /home/vicente/.gradle/caches/8.13/transforms/2d440b64289e68adb0020c49acbc785f/transformed/runtime/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.runtime:runtime-android:1.9.0] /home/vicente/.gradle/caches/8.13/transforms/2d440b64289e68adb0020c49acbc785f/transformed/runtime/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.runtime:runtime-saveable-android:1.9.0] /home/vicente/.gradle/caches/8.13/transforms/d1539e76d350b35c29de195291392609/transformed/runtime-saveable/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.runtime:runtime-saveable-android:1.9.0] /home/vicente/.gradle/caches/8.13/transforms/d1539e76d350b35c29de195291392609/transformed/runtime-saveable/AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-runtime-compose-android:2.9.4] /home/vicente/.gradle/caches/8.13/transforms/1ae4ddc92f05aad6c9ee60fc7c459ca8/transformed/lifecycle-runtime-compose-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-runtime-compose-android:2.9.4] /home/vicente/.gradle/caches/8.13/transforms/1ae4ddc92f05aad6c9ee60fc7c459ca8/transformed/lifecycle-runtime-compose-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-savedstate-android:2.9.4] /home/vicente/.gradle/caches/8.13/transforms/cca8bc1f9dbd2037968f8f067ece687e/transformed/lifecycle-viewmodel-savedstate-release/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-savedstate-android:2.9.4] /home/vicente/.gradle/caches/8.13/transforms/cca8bc1f9dbd2037968f8f067ece687e/transformed/lifecycle-viewmodel-savedstate-release/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel:2.9.4] /home/vicente/.gradle/caches/8.13/transforms/89d98e9dd69c7bd3bd87fe8bda2a745e/transformed/lifecycle-viewmodel-2.9.4/AndroidManifest.xml:4:5-43
+MERGED from [androidx.lifecycle:lifecycle-viewmodel:2.9.4] /home/vicente/.gradle/caches/8.13/transforms/89d98e9dd69c7bd3bd87fe8bda2a745e/transformed/lifecycle-viewmodel-2.9.4/AndroidManifest.xml:4:5-43
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-android:2.9.4] /home/vicente/.gradle/caches/8.13/transforms/97c58b296debfbf6c28c0b178d0790ae/transformed/lifecycle-viewmodel-release/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-android:2.9.4] /home/vicente/.gradle/caches/8.13/transforms/97c58b296debfbf6c28c0b178d0790ae/transformed/lifecycle-viewmodel-release/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-compose-android:2.9.4] /home/vicente/.gradle/caches/8.13/transforms/6a7c20e0c8e35aadbe5fa9d1d5fed66c/transformed/lifecycle-viewmodel-compose-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-compose-android:2.9.4] /home/vicente/.gradle/caches/8.13/transforms/6a7c20e0c8e35aadbe5fa9d1d5fed66c/transformed/lifecycle-viewmodel-compose-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.material:material-icons-core-android:1.7.0] /home/vicente/.gradle/caches/8.13/transforms/01aa6f9cbb04d0361bcd20a8be797b89/transformed/material-icons-core-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.material:material-icons-core-android:1.7.0] /home/vicente/.gradle/caches/8.13/transforms/01aa6f9cbb04d0361bcd20a8be797b89/transformed/material-icons-core-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-android:1.9.0] /home/vicente/.gradle/caches/8.13/transforms/6e40f89b5a644ee9fc17b7b085af241e/transformed/ui-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-android:1.9.0] /home/vicente/.gradle/caches/8.13/transforms/6e40f89b5a644ee9fc17b7b085af241e/transformed/ui-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.autofill:autofill:1.0.0] /home/vicente/.gradle/caches/8.13/transforms/8ba261c12d966428088b5357beb45896/transformed/autofill-1.0.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.autofill:autofill:1.0.0] /home/vicente/.gradle/caches/8.13/transforms/8ba261c12d966428088b5357beb45896/transformed/autofill-1.0.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.graphics:graphics-path:1.0.1] /home/vicente/.gradle/caches/8.13/transforms/10587d6bf7588a536ac7b98130bc6098/transformed/graphics-path-1.0.1/AndroidManifest.xml:5:5-44
+MERGED from [androidx.graphics:graphics-path:1.0.1] /home/vicente/.gradle/caches/8.13/transforms/10587d6bf7588a536ac7b98130bc6098/transformed/graphics-path-1.0.1/AndroidManifest.xml:5:5-44
+MERGED from [androidx.core:core:1.17.0] /home/vicente/.gradle/caches/8.13/transforms/a5091873b6d9861dbd519283a9962827/transformed/core-1.17.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.core:core:1.17.0] /home/vicente/.gradle/caches/8.13/transforms/a5091873b6d9861dbd519283a9962827/transformed/core-1.17.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-runtime-android:2.9.4] /home/vicente/.gradle/caches/8.13/transforms/a6ce0fa006f8a1c51463fbea1d0ae971/transformed/lifecycle-runtime-release/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-runtime-android:2.9.4] /home/vicente/.gradle/caches/8.13/transforms/a6ce0fa006f8a1c51463fbea1d0ae971/transformed/lifecycle-runtime-release/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-runtime-ktx-android:2.9.4] /home/vicente/.gradle/caches/8.13/transforms/d473c2b8e4ab1456ab0f9b2e28a89605/transformed/lifecycle-runtime-ktx/AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-runtime-ktx-android:2.9.4] /home/vicente/.gradle/caches/8.13/transforms/d473c2b8e4ab1456ab0f9b2e28a89605/transformed/lifecycle-runtime-ktx/AndroidManifest.xml:5:5-44
+MERGED from [com.google.android.gms:play-services-tasks:18.2.0] /home/vicente/.gradle/caches/8.13/transforms/bb5d861e2e25acd56065d0396231edb1/transformed/play-services-tasks-18.2.0/AndroidManifest.xml:3:5-44
+MERGED from [com.google.android.gms:play-services-tasks:18.2.0] /home/vicente/.gradle/caches/8.13/transforms/bb5d861e2e25acd56065d0396231edb1/transformed/play-services-tasks-18.2.0/AndroidManifest.xml:3:5-44
+MERGED from [com.google.android.gms:play-services-basement:18.4.0] /home/vicente/.gradle/caches/8.13/transforms/b9823eac00c8501aef9402c9cf871fe4/transformed/play-services-basement-18.4.0/AndroidManifest.xml:3:5-44
+MERGED from [com.google.android.gms:play-services-basement:18.4.0] /home/vicente/.gradle/caches/8.13/transforms/b9823eac00c8501aef9402c9cf871fe4/transformed/play-services-basement-18.4.0/AndroidManifest.xml:3:5-44
+MERGED from [androidx.fragment:fragment:1.1.0] /home/vicente/.gradle/caches/8.13/transforms/66852c2e48e7dfe5c1aebded6e0982fa/transformed/fragment-1.1.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.fragment:fragment:1.1.0] /home/vicente/.gradle/caches/8.13/transforms/66852c2e48e7dfe5c1aebded6e0982fa/transformed/fragment-1.1.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.activity:activity:1.11.0] /home/vicente/.gradle/caches/8.13/transforms/d7c4a0572124daf02d3737c47ebb84ed/transformed/activity-1.11.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.activity:activity:1.11.0] /home/vicente/.gradle/caches/8.13/transforms/d7c4a0572124daf02d3737c47ebb84ed/transformed/activity-1.11.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.activity:activity-compose:1.11.0] /home/vicente/.gradle/caches/8.13/transforms/fc9e3503dbc435a3cf69711d7e4559c7/transformed/activity-compose-1.11.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.activity:activity-compose:1.11.0] /home/vicente/.gradle/caches/8.13/transforms/fc9e3503dbc435a3cf69711d7e4559c7/transformed/activity-compose-1.11.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.customview:customview-poolingcontainer:1.0.0] /home/vicente/.gradle/caches/8.13/transforms/f3fffdec20886ed415342004bd23d640/transformed/customview-poolingcontainer-1.0.0/AndroidManifest.xml:20:5-21:38
+MERGED from [androidx.customview:customview-poolingcontainer:1.0.0] /home/vicente/.gradle/caches/8.13/transforms/f3fffdec20886ed415342004bd23d640/transformed/customview-poolingcontainer-1.0.0/AndroidManifest.xml:20:5-21:38
+MERGED from [androidx.core:core-ktx:1.17.0] /home/vicente/.gradle/caches/8.13/transforms/0b304794c7963ee5c46f13a4b388aead/transformed/core-ktx-1.17.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.core:core-ktx:1.17.0] /home/vicente/.gradle/caches/8.13/transforms/0b304794c7963ee5c46f13a4b388aead/transformed/core-ktx-1.17.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.annotation:annotation-experimental:1.4.1] /home/vicente/.gradle/caches/8.13/transforms/fefeb9afe8d87d6827cae7bea8f7ba56/transformed/annotation-experimental-1.4.1/AndroidManifest.xml:5:5-44
+MERGED from [androidx.annotation:annotation-experimental:1.4.1] /home/vicente/.gradle/caches/8.13/transforms/fefeb9afe8d87d6827cae7bea8f7ba56/transformed/annotation-experimental-1.4.1/AndroidManifest.xml:5:5-44
+MERGED from [androidx.core:core-viewtree:1.0.0] /home/vicente/.gradle/caches/8.13/transforms/2153082cea40156964907f3e7a920c02/transformed/core-viewtree-1.0.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.core:core-viewtree:1.0.0] /home/vicente/.gradle/caches/8.13/transforms/2153082cea40156964907f3e7a920c02/transformed/core-viewtree-1.0.0/AndroidManifest.xml:5:5-44
+MERGED from [com.google.android.libraries.identity.googleid:googleid:1.1.0] /home/vicente/.gradle/caches/8.13/transforms/356d712dff53cdcd324755b51605ef5c/transformed/googleid-1.1.0/AndroidManifest.xml:5:5-44
+MERGED from [com.google.android.libraries.identity.googleid:googleid:1.1.0] /home/vicente/.gradle/caches/8.13/transforms/356d712dff53cdcd324755b51605ef5c/transformed/googleid-1.1.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.localbroadcastmanager:localbroadcastmanager:1.0.0] /home/vicente/.gradle/caches/8.13/transforms/10dfc37f9cb56541b92c4842f7d44cb3/transformed/localbroadcastmanager-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.localbroadcastmanager:localbroadcastmanager:1.0.0] /home/vicente/.gradle/caches/8.13/transforms/10dfc37f9cb56541b92c4842f7d44cb3/transformed/localbroadcastmanager-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [com.google.firebase:firebase-components:18.0.0] /home/vicente/.gradle/caches/8.13/transforms/dc4c7dc4c59007a13b60c12926b26817/transformed/firebase-components-18.0.0/AndroidManifest.xml:18:5-44
+MERGED from [com.google.firebase:firebase-components:18.0.0] /home/vicente/.gradle/caches/8.13/transforms/dc4c7dc4c59007a13b60c12926b26817/transformed/firebase-components-18.0.0/AndroidManifest.xml:18:5-44
+MERGED from [androidx.interpolator:interpolator:1.0.0] /home/vicente/.gradle/caches/8.13/transforms/14c97506ba47615e4d6c6e1d5976a4eb/transformed/interpolator-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.interpolator:interpolator:1.0.0] /home/vicente/.gradle/caches/8.13/transforms/14c97506ba47615e4d6c6e1d5976a4eb/transformed/interpolator-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.profileinstaller:profileinstaller:1.4.0] /home/vicente/.gradle/caches/8.13/transforms/c2d5729c6e05ffd7a6c1162def367898/transformed/profileinstaller-1.4.0/AndroidManifest.xml:21:5-44
+MERGED from [androidx.profileinstaller:profileinstaller:1.4.0] /home/vicente/.gradle/caches/8.13/transforms/c2d5729c6e05ffd7a6c1162def367898/transformed/profileinstaller-1.4.0/AndroidManifest.xml:21:5-44
+MERGED from [androidx.startup:startup-runtime:1.1.1] /home/vicente/.gradle/caches/8.13/transforms/8a6885f3ff0a866e667db94924085704/transformed/startup-runtime-1.1.1/AndroidManifest.xml:21:5-23:41
+MERGED from [androidx.startup:startup-runtime:1.1.1] /home/vicente/.gradle/caches/8.13/transforms/8a6885f3ff0a866e667db94924085704/transformed/startup-runtime-1.1.1/AndroidManifest.xml:21:5-23:41
+MERGED from [androidx.tracing:tracing:1.2.0] /home/vicente/.gradle/caches/8.13/transforms/5d40aaacfbedff6f002758c9d125164e/transformed/tracing-1.2.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.tracing:tracing:1.2.0] /home/vicente/.gradle/caches/8.13/transforms/5d40aaacfbedff6f002758c9d125164e/transformed/tracing-1.2.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] /home/vicente/.gradle/caches/8.13/transforms/2a93fca44a0c3e6386397ee7eaf13584/transformed/versionedparcelable-1.1.1/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] /home/vicente/.gradle/caches/8.13/transforms/2a93fca44a0c3e6386397ee7eaf13584/transformed/versionedparcelable-1.1.1/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.arch.core:core-runtime:2.2.0] /home/vicente/.gradle/caches/8.13/transforms/957f28b847c8129fd4d44c9233c04823/transformed/core-runtime-2.2.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.arch.core:core-runtime:2.2.0] /home/vicente/.gradle/caches/8.13/transforms/957f28b847c8129fd4d44c9233c04823/transformed/core-runtime-2.2.0/AndroidManifest.xml:20:5-44
+MERGED from [com.google.android.play:core-common:2.0.3] /home/vicente/.gradle/caches/8.13/transforms/b09add0c9cf47f2349aa4e9930d190e3/transformed/core-common-2.0.3/AndroidManifest.xml:7:5-9:41
+MERGED from [com.google.android.play:core-common:2.0.3] /home/vicente/.gradle/caches/8.13/transforms/b09add0c9cf47f2349aa4e9930d190e3/transformed/core-common-2.0.3/AndroidManifest.xml:7:5-9:41
+	tools:overrideLibrary
+		ADDED from [com.google.firebase:firebase-auth:24.0.1] /home/vicente/.gradle/caches/8.13/transforms/36ac8d30901a2ab5d608e8ccf621d408/transformed/firebase-auth-24.0.1/AndroidManifest.xml:23:9-148
+	android:targetSdkVersion
+		INJECTED from /home/vicente/AndroidStudioProjects/sistema-control-casa/app/src/main/AndroidManifest.xml
+	android:minSdkVersion
+		INJECTED from /home/vicente/AndroidStudioProjects/sistema-control-casa/app/src/main/AndroidManifest.xml
+uses-permission#android.permission.INTERNET
+ADDED from [com.google.firebase:firebase-auth:24.0.1] /home/vicente/.gradle/caches/8.13/transforms/36ac8d30901a2ab5d608e8ccf621d408/transformed/firebase-auth-24.0.1/AndroidManifest.xml:25:5-67
+MERGED from [com.google.android.recaptcha:recaptcha:18.6.1] /home/vicente/.gradle/caches/8.13/transforms/a05b621f39eeef7c81e7c0796dc1b757/transformed/recaptcha-18.6.1/AndroidManifest.xml:7:5-67
+MERGED from [com.google.android.recaptcha:recaptcha:18.6.1] /home/vicente/.gradle/caches/8.13/transforms/a05b621f39eeef7c81e7c0796dc1b757/transformed/recaptcha-18.6.1/AndroidManifest.xml:7:5-67
+	android:name
+		ADDED from [com.google.firebase:firebase-auth:24.0.1] /home/vicente/.gradle/caches/8.13/transforms/36ac8d30901a2ab5d608e8ccf621d408/transformed/firebase-auth-24.0.1/AndroidManifest.xml:25:22-64
+uses-permission#android.permission.ACCESS_NETWORK_STATE
+ADDED from [com.google.firebase:firebase-auth:24.0.1] /home/vicente/.gradle/caches/8.13/transforms/36ac8d30901a2ab5d608e8ccf621d408/transformed/firebase-auth-24.0.1/AndroidManifest.xml:26:5-79
+MERGED from [com.google.android.recaptcha:recaptcha:18.6.1] /home/vicente/.gradle/caches/8.13/transforms/a05b621f39eeef7c81e7c0796dc1b757/transformed/recaptcha-18.6.1/AndroidManifest.xml:8:5-79
+MERGED from [com.google.android.recaptcha:recaptcha:18.6.1] /home/vicente/.gradle/caches/8.13/transforms/a05b621f39eeef7c81e7c0796dc1b757/transformed/recaptcha-18.6.1/AndroidManifest.xml:8:5-79
+	android:name
+		ADDED from [com.google.firebase:firebase-auth:24.0.1] /home/vicente/.gradle/caches/8.13/transforms/36ac8d30901a2ab5d608e8ccf621d408/transformed/firebase-auth-24.0.1/AndroidManifest.xml:26:22-76
+activity#com.google.firebase.auth.internal.GenericIdpActivity
+ADDED from [com.google.firebase:firebase-auth:24.0.1] /home/vicente/.gradle/caches/8.13/transforms/36ac8d30901a2ab5d608e8ccf621d408/transformed/firebase-auth-24.0.1/AndroidManifest.xml:29:9-46:20
+	android:excludeFromRecents
+		ADDED from [com.google.firebase:firebase-auth:24.0.1] /home/vicente/.gradle/caches/8.13/transforms/36ac8d30901a2ab5d608e8ccf621d408/transformed/firebase-auth-24.0.1/AndroidManifest.xml:31:13-46
+	android:launchMode
+		ADDED from [com.google.firebase:firebase-auth:24.0.1] /home/vicente/.gradle/caches/8.13/transforms/36ac8d30901a2ab5d608e8ccf621d408/transformed/firebase-auth-24.0.1/AndroidManifest.xml:33:13-44
+	android:exported
+		ADDED from [com.google.firebase:firebase-auth:24.0.1] /home/vicente/.gradle/caches/8.13/transforms/36ac8d30901a2ab5d608e8ccf621d408/transformed/firebase-auth-24.0.1/AndroidManifest.xml:32:13-36
+	android:theme
+		ADDED from [com.google.firebase:firebase-auth:24.0.1] /home/vicente/.gradle/caches/8.13/transforms/36ac8d30901a2ab5d608e8ccf621d408/transformed/firebase-auth-24.0.1/AndroidManifest.xml:34:13-72
+	android:name
+		ADDED from [com.google.firebase:firebase-auth:24.0.1] /home/vicente/.gradle/caches/8.13/transforms/36ac8d30901a2ab5d608e8ccf621d408/transformed/firebase-auth-24.0.1/AndroidManifest.xml:30:13-80
+intent-filter#action:name:android.intent.action.VIEW+category:name:android.intent.category.BROWSABLE+category:name:android.intent.category.DEFAULT+data:host:firebase.auth+data:path:/+data:scheme:genericidp
+ADDED from [com.google.firebase:firebase-auth:24.0.1] /home/vicente/.gradle/caches/8.13/transforms/36ac8d30901a2ab5d608e8ccf621d408/transformed/firebase-auth-24.0.1/AndroidManifest.xml:35:13-45:29
+action#android.intent.action.VIEW
+ADDED from [com.google.firebase:firebase-auth:24.0.1] /home/vicente/.gradle/caches/8.13/transforms/36ac8d30901a2ab5d608e8ccf621d408/transformed/firebase-auth-24.0.1/AndroidManifest.xml:36:17-69
+	android:name
+		ADDED from [com.google.firebase:firebase-auth:24.0.1] /home/vicente/.gradle/caches/8.13/transforms/36ac8d30901a2ab5d608e8ccf621d408/transformed/firebase-auth-24.0.1/AndroidManifest.xml:36:25-66
+category#android.intent.category.DEFAULT
+ADDED from [com.google.firebase:firebase-auth:24.0.1] /home/vicente/.gradle/caches/8.13/transforms/36ac8d30901a2ab5d608e8ccf621d408/transformed/firebase-auth-24.0.1/AndroidManifest.xml:38:17-76
+	android:name
+		ADDED from [com.google.firebase:firebase-auth:24.0.1] /home/vicente/.gradle/caches/8.13/transforms/36ac8d30901a2ab5d608e8ccf621d408/transformed/firebase-auth-24.0.1/AndroidManifest.xml:38:27-73
+category#android.intent.category.BROWSABLE
+ADDED from [com.google.firebase:firebase-auth:24.0.1] /home/vicente/.gradle/caches/8.13/transforms/36ac8d30901a2ab5d608e8ccf621d408/transformed/firebase-auth-24.0.1/AndroidManifest.xml:39:17-78
+	android:name
+		ADDED from [com.google.firebase:firebase-auth:24.0.1] /home/vicente/.gradle/caches/8.13/transforms/36ac8d30901a2ab5d608e8ccf621d408/transformed/firebase-auth-24.0.1/AndroidManifest.xml:39:27-75
+data
+ADDED from [com.google.firebase:firebase-auth:24.0.1] /home/vicente/.gradle/caches/8.13/transforms/36ac8d30901a2ab5d608e8ccf621d408/transformed/firebase-auth-24.0.1/AndroidManifest.xml:41:17-44:51
+	android:path
+		ADDED from [com.google.firebase:firebase-auth:24.0.1] /home/vicente/.gradle/caches/8.13/transforms/36ac8d30901a2ab5d608e8ccf621d408/transformed/firebase-auth-24.0.1/AndroidManifest.xml:43:21-37
+	android:host
+		ADDED from [com.google.firebase:firebase-auth:24.0.1] /home/vicente/.gradle/caches/8.13/transforms/36ac8d30901a2ab5d608e8ccf621d408/transformed/firebase-auth-24.0.1/AndroidManifest.xml:42:21-49
+	android:scheme
+		ADDED from [com.google.firebase:firebase-auth:24.0.1] /home/vicente/.gradle/caches/8.13/transforms/36ac8d30901a2ab5d608e8ccf621d408/transformed/firebase-auth-24.0.1/AndroidManifest.xml:44:21-48
+activity#com.google.firebase.auth.internal.RecaptchaActivity
+ADDED from [com.google.firebase:firebase-auth:24.0.1] /home/vicente/.gradle/caches/8.13/transforms/36ac8d30901a2ab5d608e8ccf621d408/transformed/firebase-auth-24.0.1/AndroidManifest.xml:47:9-64:20
+	android:excludeFromRecents
+		ADDED from [com.google.firebase:firebase-auth:24.0.1] /home/vicente/.gradle/caches/8.13/transforms/36ac8d30901a2ab5d608e8ccf621d408/transformed/firebase-auth-24.0.1/AndroidManifest.xml:49:13-46
+	android:launchMode
+		ADDED from [com.google.firebase:firebase-auth:24.0.1] /home/vicente/.gradle/caches/8.13/transforms/36ac8d30901a2ab5d608e8ccf621d408/transformed/firebase-auth-24.0.1/AndroidManifest.xml:51:13-44
+	android:exported
+		ADDED from [com.google.firebase:firebase-auth:24.0.1] /home/vicente/.gradle/caches/8.13/transforms/36ac8d30901a2ab5d608e8ccf621d408/transformed/firebase-auth-24.0.1/AndroidManifest.xml:50:13-36
+	android:theme
+		ADDED from [com.google.firebase:firebase-auth:24.0.1] /home/vicente/.gradle/caches/8.13/transforms/36ac8d30901a2ab5d608e8ccf621d408/transformed/firebase-auth-24.0.1/AndroidManifest.xml:52:13-72
+	android:name
+		ADDED from [com.google.firebase:firebase-auth:24.0.1] /home/vicente/.gradle/caches/8.13/transforms/36ac8d30901a2ab5d608e8ccf621d408/transformed/firebase-auth-24.0.1/AndroidManifest.xml:48:13-79
+intent-filter#action:name:android.intent.action.VIEW+category:name:android.intent.category.BROWSABLE+category:name:android.intent.category.DEFAULT+data:host:firebase.auth+data:path:/+data:scheme:recaptcha
+ADDED from [com.google.firebase:firebase-auth:24.0.1] /home/vicente/.gradle/caches/8.13/transforms/36ac8d30901a2ab5d608e8ccf621d408/transformed/firebase-auth-24.0.1/AndroidManifest.xml:53:13-63:29
+service#com.google.firebase.components.ComponentDiscoveryService
+ADDED from [com.google.firebase:firebase-auth:24.0.1] /home/vicente/.gradle/caches/8.13/transforms/36ac8d30901a2ab5d608e8ccf621d408/transformed/firebase-auth-24.0.1/AndroidManifest.xml:66:9-72:19
+MERGED from [com.google.firebase:firebase-common:21.0.0] /home/vicente/.gradle/caches/8.13/transforms/fd43a1941da1822fe2cf08179ae756c2/transformed/firebase-common-21.0.0/AndroidManifest.xml:30:9-38:19
+MERGED from [com.google.firebase:firebase-common:21.0.0] /home/vicente/.gradle/caches/8.13/transforms/fd43a1941da1822fe2cf08179ae756c2/transformed/firebase-common-21.0.0/AndroidManifest.xml:30:9-38:19
+	android:exported
+		ADDED from [com.google.firebase:firebase-auth:24.0.1] /home/vicente/.gradle/caches/8.13/transforms/36ac8d30901a2ab5d608e8ccf621d408/transformed/firebase-auth-24.0.1/AndroidManifest.xml:68:13-37
+	tools:targetApi
+		ADDED from [com.google.firebase:firebase-common:21.0.0] /home/vicente/.gradle/caches/8.13/transforms/fd43a1941da1822fe2cf08179ae756c2/transformed/firebase-common-21.0.0/AndroidManifest.xml:34:13-32
+	android:directBootAware
+		ADDED from [com.google.firebase:firebase-common:21.0.0] /home/vicente/.gradle/caches/8.13/transforms/fd43a1941da1822fe2cf08179ae756c2/transformed/firebase-common-21.0.0/AndroidManifest.xml:32:13-43
+	android:name
+		ADDED from [com.google.firebase:firebase-auth:24.0.1] /home/vicente/.gradle/caches/8.13/transforms/36ac8d30901a2ab5d608e8ccf621d408/transformed/firebase-auth-24.0.1/AndroidManifest.xml:67:13-84
+meta-data#com.google.firebase.components:com.google.firebase.auth.FirebaseAuthRegistrar
+ADDED from [com.google.firebase:firebase-auth:24.0.1] /home/vicente/.gradle/caches/8.13/transforms/36ac8d30901a2ab5d608e8ccf621d408/transformed/firebase-auth-24.0.1/AndroidManifest.xml:69:13-71:85
+	android:value
+		ADDED from [com.google.firebase:firebase-auth:24.0.1] /home/vicente/.gradle/caches/8.13/transforms/36ac8d30901a2ab5d608e8ccf621d408/transformed/firebase-auth-24.0.1/AndroidManifest.xml:71:17-82
+	android:name
+		ADDED from [com.google.firebase:firebase-auth:24.0.1] /home/vicente/.gradle/caches/8.13/transforms/36ac8d30901a2ab5d608e8ccf621d408/transformed/firebase-auth-24.0.1/AndroidManifest.xml:70:17-109
+service#androidx.credentials.playservices.CredentialProviderMetadataHolder
+ADDED from [androidx.credentials:credentials-play-services-auth:1.2.0-rc01] /home/vicente/.gradle/caches/8.13/transforms/2b78142ec085441a46c30e36005db826/transformed/credentials-play-services-auth-1.2.0-rc01/AndroidManifest.xml:24:9-32:19
+	android:enabled
+		ADDED from [androidx.credentials:credentials-play-services-auth:1.2.0-rc01] /home/vicente/.gradle/caches/8.13/transforms/2b78142ec085441a46c30e36005db826/transformed/credentials-play-services-auth-1.2.0-rc01/AndroidManifest.xml:26:13-35
+	android:exported
+		ADDED from [androidx.credentials:credentials-play-services-auth:1.2.0-rc01] /home/vicente/.gradle/caches/8.13/transforms/2b78142ec085441a46c30e36005db826/transformed/credentials-play-services-auth-1.2.0-rc01/AndroidManifest.xml:27:13-37
+	tools:ignore
+		ADDED from [androidx.credentials:credentials-play-services-auth:1.2.0-rc01] /home/vicente/.gradle/caches/8.13/transforms/2b78142ec085441a46c30e36005db826/transformed/credentials-play-services-auth-1.2.0-rc01/AndroidManifest.xml:28:13-60
+	android:name
+		ADDED from [androidx.credentials:credentials-play-services-auth:1.2.0-rc01] /home/vicente/.gradle/caches/8.13/transforms/2b78142ec085441a46c30e36005db826/transformed/credentials-play-services-auth-1.2.0-rc01/AndroidManifest.xml:25:13-94
+meta-data#androidx.credentials.CREDENTIAL_PROVIDER_KEY
+ADDED from [androidx.credentials:credentials-play-services-auth:1.2.0-rc01] /home/vicente/.gradle/caches/8.13/transforms/2b78142ec085441a46c30e36005db826/transformed/credentials-play-services-auth-1.2.0-rc01/AndroidManifest.xml:29:13-31:104
+	android:value
+		ADDED from [androidx.credentials:credentials-play-services-auth:1.2.0-rc01] /home/vicente/.gradle/caches/8.13/transforms/2b78142ec085441a46c30e36005db826/transformed/credentials-play-services-auth-1.2.0-rc01/AndroidManifest.xml:31:17-101
+	android:name
+		ADDED from [androidx.credentials:credentials-play-services-auth:1.2.0-rc01] /home/vicente/.gradle/caches/8.13/transforms/2b78142ec085441a46c30e36005db826/transformed/credentials-play-services-auth-1.2.0-rc01/AndroidManifest.xml:30:17-76
+activity#androidx.credentials.playservices.HiddenActivity
+ADDED from [androidx.credentials:credentials-play-services-auth:1.2.0-rc01] /home/vicente/.gradle/caches/8.13/transforms/2b78142ec085441a46c30e36005db826/transformed/credentials-play-services-auth-1.2.0-rc01/AndroidManifest.xml:34:9-41:20
+	android:fitsSystemWindows
+		ADDED from [androidx.credentials:credentials-play-services-auth:1.2.0-rc01] /home/vicente/.gradle/caches/8.13/transforms/2b78142ec085441a46c30e36005db826/transformed/credentials-play-services-auth-1.2.0-rc01/AndroidManifest.xml:39:13-45
+	android:enabled
+		ADDED from [androidx.credentials:credentials-play-services-auth:1.2.0-rc01] /home/vicente/.gradle/caches/8.13/transforms/2b78142ec085441a46c30e36005db826/transformed/credentials-play-services-auth-1.2.0-rc01/AndroidManifest.xml:37:13-35
+	android:exported
+		ADDED from [androidx.credentials:credentials-play-services-auth:1.2.0-rc01] /home/vicente/.gradle/caches/8.13/transforms/2b78142ec085441a46c30e36005db826/transformed/credentials-play-services-auth-1.2.0-rc01/AndroidManifest.xml:38:13-37
+	android:configChanges
+		ADDED from [androidx.credentials:credentials-play-services-auth:1.2.0-rc01] /home/vicente/.gradle/caches/8.13/transforms/2b78142ec085441a46c30e36005db826/transformed/credentials-play-services-auth-1.2.0-rc01/AndroidManifest.xml:36:13-87
+	android:theme
+		ADDED from [androidx.credentials:credentials-play-services-auth:1.2.0-rc01] /home/vicente/.gradle/caches/8.13/transforms/2b78142ec085441a46c30e36005db826/transformed/credentials-play-services-auth-1.2.0-rc01/AndroidManifest.xml:40:13-48
+	android:name
+		ADDED from [androidx.credentials:credentials-play-services-auth:1.2.0-rc01] /home/vicente/.gradle/caches/8.13/transforms/2b78142ec085441a46c30e36005db826/transformed/credentials-play-services-auth-1.2.0-rc01/AndroidManifest.xml:35:13-76
+activity#com.google.android.gms.auth.api.signin.internal.SignInHubActivity
+ADDED from [com.google.android.gms:play-services-auth:20.7.0] /home/vicente/.gradle/caches/8.13/transforms/9e763d4ad36dbb398411850dc3a64cb8/transformed/play-services-auth-20.7.0/AndroidManifest.xml:23:9-27:75
+	android:excludeFromRecents
+		ADDED from [com.google.android.gms:play-services-auth:20.7.0] /home/vicente/.gradle/caches/8.13/transforms/9e763d4ad36dbb398411850dc3a64cb8/transformed/play-services-auth-20.7.0/AndroidManifest.xml:25:13-46
+	android:exported
+		ADDED from [com.google.android.gms:play-services-auth:20.7.0] /home/vicente/.gradle/caches/8.13/transforms/9e763d4ad36dbb398411850dc3a64cb8/transformed/play-services-auth-20.7.0/AndroidManifest.xml:26:13-37
+	android:theme
+		ADDED from [com.google.android.gms:play-services-auth:20.7.0] /home/vicente/.gradle/caches/8.13/transforms/9e763d4ad36dbb398411850dc3a64cb8/transformed/play-services-auth-20.7.0/AndroidManifest.xml:27:13-72
+	android:name
+		ADDED from [com.google.android.gms:play-services-auth:20.7.0] /home/vicente/.gradle/caches/8.13/transforms/9e763d4ad36dbb398411850dc3a64cb8/transformed/play-services-auth-20.7.0/AndroidManifest.xml:24:13-93
+service#com.google.android.gms.auth.api.signin.RevocationBoundService
+ADDED from [com.google.android.gms:play-services-auth:20.7.0] /home/vicente/.gradle/caches/8.13/transforms/9e763d4ad36dbb398411850dc3a64cb8/transformed/play-services-auth-20.7.0/AndroidManifest.xml:33:9-37:51
+	android:exported
+		ADDED from [com.google.android.gms:play-services-auth:20.7.0] /home/vicente/.gradle/caches/8.13/transforms/9e763d4ad36dbb398411850dc3a64cb8/transformed/play-services-auth-20.7.0/AndroidManifest.xml:35:13-36
+	android:visibleToInstantApps
+		ADDED from [com.google.android.gms:play-services-auth:20.7.0] /home/vicente/.gradle/caches/8.13/transforms/9e763d4ad36dbb398411850dc3a64cb8/transformed/play-services-auth-20.7.0/AndroidManifest.xml:37:13-48
+	android:permission
+		ADDED from [com.google.android.gms:play-services-auth:20.7.0] /home/vicente/.gradle/caches/8.13/transforms/9e763d4ad36dbb398411850dc3a64cb8/transformed/play-services-auth-20.7.0/AndroidManifest.xml:36:13-107
+	android:name
+		ADDED from [com.google.android.gms:play-services-auth:20.7.0] /home/vicente/.gradle/caches/8.13/transforms/9e763d4ad36dbb398411850dc3a64cb8/transformed/play-services-auth-20.7.0/AndroidManifest.xml:34:13-89
+uses-permission#com.google.android.providers.gsf.permission.READ_GSERVICES
+ADDED from [com.google.android.recaptcha:recaptcha:18.6.1] /home/vicente/.gradle/caches/8.13/transforms/a05b621f39eeef7c81e7c0796dc1b757/transformed/recaptcha-18.6.1/AndroidManifest.xml:9:5-98
+	android:name
+		ADDED from [com.google.android.recaptcha:recaptcha:18.6.1] /home/vicente/.gradle/caches/8.13/transforms/a05b621f39eeef7c81e7c0796dc1b757/transformed/recaptcha-18.6.1/AndroidManifest.xml:9:22-95
+provider#com.google.firebase.provider.FirebaseInitProvider
+ADDED from [com.google.firebase:firebase-common:21.0.0] /home/vicente/.gradle/caches/8.13/transforms/fd43a1941da1822fe2cf08179ae756c2/transformed/firebase-common-21.0.0/AndroidManifest.xml:23:9-28:39
+	android:authorities
+		ADDED from [com.google.firebase:firebase-common:21.0.0] /home/vicente/.gradle/caches/8.13/transforms/fd43a1941da1822fe2cf08179ae756c2/transformed/firebase-common-21.0.0/AndroidManifest.xml:25:13-72
+	android:exported
+		ADDED from [com.google.firebase:firebase-common:21.0.0] /home/vicente/.gradle/caches/8.13/transforms/fd43a1941da1822fe2cf08179ae756c2/transformed/firebase-common-21.0.0/AndroidManifest.xml:27:13-37
+	android:directBootAware
+		ADDED from [com.google.firebase:firebase-common:21.0.0] /home/vicente/.gradle/caches/8.13/transforms/fd43a1941da1822fe2cf08179ae756c2/transformed/firebase-common-21.0.0/AndroidManifest.xml:26:13-43
+	android:initOrder
+		ADDED from [com.google.firebase:firebase-common:21.0.0] /home/vicente/.gradle/caches/8.13/transforms/fd43a1941da1822fe2cf08179ae756c2/transformed/firebase-common-21.0.0/AndroidManifest.xml:28:13-36
+	android:name
+		ADDED from [com.google.firebase:firebase-common:21.0.0] /home/vicente/.gradle/caches/8.13/transforms/fd43a1941da1822fe2cf08179ae756c2/transformed/firebase-common-21.0.0/AndroidManifest.xml:24:13-77
+meta-data#com.google.firebase.components:com.google.firebase.FirebaseCommonKtxRegistrar
+ADDED from [com.google.firebase:firebase-common:21.0.0] /home/vicente/.gradle/caches/8.13/transforms/fd43a1941da1822fe2cf08179ae756c2/transformed/firebase-common-21.0.0/AndroidManifest.xml:35:13-37:85
+	android:value
+		ADDED from [com.google.firebase:firebase-common:21.0.0] /home/vicente/.gradle/caches/8.13/transforms/fd43a1941da1822fe2cf08179ae756c2/transformed/firebase-common-21.0.0/AndroidManifest.xml:37:17-82
+	android:name
+		ADDED from [com.google.firebase:firebase-common:21.0.0] /home/vicente/.gradle/caches/8.13/transforms/fd43a1941da1822fe2cf08179ae756c2/transformed/firebase-common-21.0.0/AndroidManifest.xml:36:17-109
+activity#com.google.android.gms.common.api.GoogleApiActivity
+ADDED from [com.google.android.gms:play-services-base:18.0.1] /home/vicente/.gradle/caches/8.13/transforms/57bbd10e0f51b826ac7a42c48614e6cf/transformed/play-services-base-18.0.1/AndroidManifest.xml:20:9-22:45
+	android:exported
+		ADDED from [com.google.android.gms:play-services-base:18.0.1] /home/vicente/.gradle/caches/8.13/transforms/57bbd10e0f51b826ac7a42c48614e6cf/transformed/play-services-base-18.0.1/AndroidManifest.xml:22:19-43
+	android:theme
+		ADDED from [com.google.android.gms:play-services-base:18.0.1] /home/vicente/.gradle/caches/8.13/transforms/57bbd10e0f51b826ac7a42c48614e6cf/transformed/play-services-base-18.0.1/AndroidManifest.xml:21:19-78
+	android:name
+		ADDED from [com.google.android.gms:play-services-base:18.0.1] /home/vicente/.gradle/caches/8.13/transforms/57bbd10e0f51b826ac7a42c48614e6cf/transformed/play-services-base-18.0.1/AndroidManifest.xml:20:19-85
+activity#androidx.compose.ui.tooling.PreviewActivity
+ADDED from [androidx.compose.ui:ui-tooling-android:1.9.0] /home/vicente/.gradle/caches/8.13/transforms/35e1a6687e4bf8ce5e446632d44807b7/transformed/ui-tooling/AndroidManifest.xml:23:9-25:39
+	android:exported
+		ADDED from [androidx.compose.ui:ui-tooling-android:1.9.0] /home/vicente/.gradle/caches/8.13/transforms/35e1a6687e4bf8ce5e446632d44807b7/transformed/ui-tooling/AndroidManifest.xml:25:13-36
+	android:name
+		ADDED from [androidx.compose.ui:ui-tooling-android:1.9.0] /home/vicente/.gradle/caches/8.13/transforms/35e1a6687e4bf8ce5e446632d44807b7/transformed/ui-tooling/AndroidManifest.xml:24:13-71
+activity#androidx.activity.ComponentActivity
+ADDED from [androidx.compose.ui:ui-test-manifest:1.9.0] /home/vicente/.gradle/caches/8.13/transforms/cd5c9c6263bca8b73aa275810326f9f8/transformed/ui-test-manifest-1.9.0/AndroidManifest.xml:23:9-26:79
+	android:exported
+		ADDED from [androidx.compose.ui:ui-test-manifest:1.9.0] /home/vicente/.gradle/caches/8.13/transforms/cd5c9c6263bca8b73aa275810326f9f8/transformed/ui-test-manifest-1.9.0/AndroidManifest.xml:25:13-36
+	android:theme
+		ADDED from [androidx.compose.ui:ui-test-manifest:1.9.0] /home/vicente/.gradle/caches/8.13/transforms/cd5c9c6263bca8b73aa275810326f9f8/transformed/ui-test-manifest-1.9.0/AndroidManifest.xml:26:13-76
+	android:name
+		ADDED from [androidx.compose.ui:ui-test-manifest:1.9.0] /home/vicente/.gradle/caches/8.13/transforms/cd5c9c6263bca8b73aa275810326f9f8/transformed/ui-test-manifest-1.9.0/AndroidManifest.xml:24:13-63
+provider#androidx.startup.InitializationProvider
+ADDED from [androidx.emoji2:emoji2:1.4.0] /home/vicente/.gradle/caches/8.13/transforms/6f01e1f788047db3f7697ba62e285cce/transformed/emoji2-1.4.0/AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.lifecycle:lifecycle-process:2.9.4] /home/vicente/.gradle/caches/8.13/transforms/48a3cd8b41e97728b92d690428c23669/transformed/lifecycle-process-2.9.4/AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.lifecycle:lifecycle-process:2.9.4] /home/vicente/.gradle/caches/8.13/transforms/48a3cd8b41e97728b92d690428c23669/transformed/lifecycle-process-2.9.4/AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.profileinstaller:profileinstaller:1.4.0] /home/vicente/.gradle/caches/8.13/transforms/c2d5729c6e05ffd7a6c1162def367898/transformed/profileinstaller-1.4.0/AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.profileinstaller:profileinstaller:1.4.0] /home/vicente/.gradle/caches/8.13/transforms/c2d5729c6e05ffd7a6c1162def367898/transformed/profileinstaller-1.4.0/AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.startup:startup-runtime:1.1.1] /home/vicente/.gradle/caches/8.13/transforms/8a6885f3ff0a866e667db94924085704/transformed/startup-runtime-1.1.1/AndroidManifest.xml:26:9-30:34
+MERGED from [androidx.startup:startup-runtime:1.1.1] /home/vicente/.gradle/caches/8.13/transforms/8a6885f3ff0a866e667db94924085704/transformed/startup-runtime-1.1.1/AndroidManifest.xml:26:9-30:34
+	tools:node
+		ADDED from [androidx.emoji2:emoji2:1.4.0] /home/vicente/.gradle/caches/8.13/transforms/6f01e1f788047db3f7697ba62e285cce/transformed/emoji2-1.4.0/AndroidManifest.xml:28:13-31
+	android:authorities
+		ADDED from [androidx.emoji2:emoji2:1.4.0] /home/vicente/.gradle/caches/8.13/transforms/6f01e1f788047db3f7697ba62e285cce/transformed/emoji2-1.4.0/AndroidManifest.xml:26:13-68
+	android:exported
+		ADDED from [androidx.emoji2:emoji2:1.4.0] /home/vicente/.gradle/caches/8.13/transforms/6f01e1f788047db3f7697ba62e285cce/transformed/emoji2-1.4.0/AndroidManifest.xml:27:13-37
+	android:name
+		ADDED from [androidx.emoji2:emoji2:1.4.0] /home/vicente/.gradle/caches/8.13/transforms/6f01e1f788047db3f7697ba62e285cce/transformed/emoji2-1.4.0/AndroidManifest.xml:25:13-67
+meta-data#androidx.emoji2.text.EmojiCompatInitializer
+ADDED from [androidx.emoji2:emoji2:1.4.0] /home/vicente/.gradle/caches/8.13/transforms/6f01e1f788047db3f7697ba62e285cce/transformed/emoji2-1.4.0/AndroidManifest.xml:29:13-31:52
+	android:value
+		ADDED from [androidx.emoji2:emoji2:1.4.0] /home/vicente/.gradle/caches/8.13/transforms/6f01e1f788047db3f7697ba62e285cce/transformed/emoji2-1.4.0/AndroidManifest.xml:31:17-49
+	android:name
+		ADDED from [androidx.emoji2:emoji2:1.4.0] /home/vicente/.gradle/caches/8.13/transforms/6f01e1f788047db3f7697ba62e285cce/transformed/emoji2-1.4.0/AndroidManifest.xml:30:17-75
+meta-data#androidx.lifecycle.ProcessLifecycleInitializer
+ADDED from [androidx.lifecycle:lifecycle-process:2.9.4] /home/vicente/.gradle/caches/8.13/transforms/48a3cd8b41e97728b92d690428c23669/transformed/lifecycle-process-2.9.4/AndroidManifest.xml:29:13-31:52
+	android:value
+		ADDED from [androidx.lifecycle:lifecycle-process:2.9.4] /home/vicente/.gradle/caches/8.13/transforms/48a3cd8b41e97728b92d690428c23669/transformed/lifecycle-process-2.9.4/AndroidManifest.xml:31:17-49
+	android:name
+		ADDED from [androidx.lifecycle:lifecycle-process:2.9.4] /home/vicente/.gradle/caches/8.13/transforms/48a3cd8b41e97728b92d690428c23669/transformed/lifecycle-process-2.9.4/AndroidManifest.xml:30:17-78
+permission#${applicationId}.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
+ADDED from [androidx.core:core:1.17.0] /home/vicente/.gradle/caches/8.13/transforms/a5091873b6d9861dbd519283a9962827/transformed/core-1.17.0/AndroidManifest.xml:22:5-24:47
+	android:protectionLevel
+		ADDED from [androidx.core:core:1.17.0] /home/vicente/.gradle/caches/8.13/transforms/a5091873b6d9861dbd519283a9962827/transformed/core-1.17.0/AndroidManifest.xml:24:9-44
+	android:name
+		ADDED from [androidx.core:core:1.17.0] /home/vicente/.gradle/caches/8.13/transforms/a5091873b6d9861dbd519283a9962827/transformed/core-1.17.0/AndroidManifest.xml:23:9-81
+permission#com.example.prueba.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
+ADDED from [androidx.core:core:1.17.0] /home/vicente/.gradle/caches/8.13/transforms/a5091873b6d9861dbd519283a9962827/transformed/core-1.17.0/AndroidManifest.xml:22:5-24:47
+	android:protectionLevel
+		ADDED from [androidx.core:core:1.17.0] /home/vicente/.gradle/caches/8.13/transforms/a5091873b6d9861dbd519283a9962827/transformed/core-1.17.0/AndroidManifest.xml:24:9-44
+	android:name
+		ADDED from [androidx.core:core:1.17.0] /home/vicente/.gradle/caches/8.13/transforms/a5091873b6d9861dbd519283a9962827/transformed/core-1.17.0/AndroidManifest.xml:23:9-81
+uses-permission#${applicationId}.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
+ADDED from [androidx.core:core:1.17.0] /home/vicente/.gradle/caches/8.13/transforms/a5091873b6d9861dbd519283a9962827/transformed/core-1.17.0/AndroidManifest.xml:26:5-97
+	android:name
+		ADDED from [androidx.core:core:1.17.0] /home/vicente/.gradle/caches/8.13/transforms/a5091873b6d9861dbd519283a9962827/transformed/core-1.17.0/AndroidManifest.xml:26:22-94
+uses-permission#com.example.prueba.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
+ADDED from [androidx.core:core:1.17.0] /home/vicente/.gradle/caches/8.13/transforms/a5091873b6d9861dbd519283a9962827/transformed/core-1.17.0/AndroidManifest.xml:26:5-97
+	android:name
+		ADDED from [androidx.core:core:1.17.0] /home/vicente/.gradle/caches/8.13/transforms/a5091873b6d9861dbd519283a9962827/transformed/core-1.17.0/AndroidManifest.xml:26:22-94
+meta-data#com.google.android.gms.version
+ADDED from [com.google.android.gms:play-services-basement:18.4.0] /home/vicente/.gradle/caches/8.13/transforms/b9823eac00c8501aef9402c9cf871fe4/transformed/play-services-basement-18.4.0/AndroidManifest.xml:6:9-122
+	android:value
+		ADDED from [com.google.android.gms:play-services-basement:18.4.0] /home/vicente/.gradle/caches/8.13/transforms/b9823eac00c8501aef9402c9cf871fe4/transformed/play-services-basement-18.4.0/AndroidManifest.xml:6:66-119
+	android:name
+		ADDED from [com.google.android.gms:play-services-basement:18.4.0] /home/vicente/.gradle/caches/8.13/transforms/b9823eac00c8501aef9402c9cf871fe4/transformed/play-services-basement-18.4.0/AndroidManifest.xml:6:20-65
+meta-data#androidx.profileinstaller.ProfileInstallerInitializer
+ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /home/vicente/.gradle/caches/8.13/transforms/c2d5729c6e05ffd7a6c1162def367898/transformed/profileinstaller-1.4.0/AndroidManifest.xml:29:13-31:52
+	android:value
+		ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /home/vicente/.gradle/caches/8.13/transforms/c2d5729c6e05ffd7a6c1162def367898/transformed/profileinstaller-1.4.0/AndroidManifest.xml:31:17-49
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /home/vicente/.gradle/caches/8.13/transforms/c2d5729c6e05ffd7a6c1162def367898/transformed/profileinstaller-1.4.0/AndroidManifest.xml:30:17-85
+receiver#androidx.profileinstaller.ProfileInstallReceiver
+ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /home/vicente/.gradle/caches/8.13/transforms/c2d5729c6e05ffd7a6c1162def367898/transformed/profileinstaller-1.4.0/AndroidManifest.xml:34:9-52:20
+	android:enabled
+		ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /home/vicente/.gradle/caches/8.13/transforms/c2d5729c6e05ffd7a6c1162def367898/transformed/profileinstaller-1.4.0/AndroidManifest.xml:37:13-35
+	android:exported
+		ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /home/vicente/.gradle/caches/8.13/transforms/c2d5729c6e05ffd7a6c1162def367898/transformed/profileinstaller-1.4.0/AndroidManifest.xml:38:13-36
+	android:permission
+		ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /home/vicente/.gradle/caches/8.13/transforms/c2d5729c6e05ffd7a6c1162def367898/transformed/profileinstaller-1.4.0/AndroidManifest.xml:39:13-57
+	android:directBootAware
+		ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /home/vicente/.gradle/caches/8.13/transforms/c2d5729c6e05ffd7a6c1162def367898/transformed/profileinstaller-1.4.0/AndroidManifest.xml:36:13-44
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /home/vicente/.gradle/caches/8.13/transforms/c2d5729c6e05ffd7a6c1162def367898/transformed/profileinstaller-1.4.0/AndroidManifest.xml:35:13-76
+intent-filter#action:name:androidx.profileinstaller.action.INSTALL_PROFILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /home/vicente/.gradle/caches/8.13/transforms/c2d5729c6e05ffd7a6c1162def367898/transformed/profileinstaller-1.4.0/AndroidManifest.xml:40:13-42:29
+action#androidx.profileinstaller.action.INSTALL_PROFILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /home/vicente/.gradle/caches/8.13/transforms/c2d5729c6e05ffd7a6c1162def367898/transformed/profileinstaller-1.4.0/AndroidManifest.xml:41:17-91
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /home/vicente/.gradle/caches/8.13/transforms/c2d5729c6e05ffd7a6c1162def367898/transformed/profileinstaller-1.4.0/AndroidManifest.xml:41:25-88
+intent-filter#action:name:androidx.profileinstaller.action.SKIP_FILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /home/vicente/.gradle/caches/8.13/transforms/c2d5729c6e05ffd7a6c1162def367898/transformed/profileinstaller-1.4.0/AndroidManifest.xml:43:13-45:29
+action#androidx.profileinstaller.action.SKIP_FILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /home/vicente/.gradle/caches/8.13/transforms/c2d5729c6e05ffd7a6c1162def367898/transformed/profileinstaller-1.4.0/AndroidManifest.xml:44:17-85
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /home/vicente/.gradle/caches/8.13/transforms/c2d5729c6e05ffd7a6c1162def367898/transformed/profileinstaller-1.4.0/AndroidManifest.xml:44:25-82
+intent-filter#action:name:androidx.profileinstaller.action.SAVE_PROFILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /home/vicente/.gradle/caches/8.13/transforms/c2d5729c6e05ffd7a6c1162def367898/transformed/profileinstaller-1.4.0/AndroidManifest.xml:46:13-48:29
+action#androidx.profileinstaller.action.SAVE_PROFILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /home/vicente/.gradle/caches/8.13/transforms/c2d5729c6e05ffd7a6c1162def367898/transformed/profileinstaller-1.4.0/AndroidManifest.xml:47:17-88
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /home/vicente/.gradle/caches/8.13/transforms/c2d5729c6e05ffd7a6c1162def367898/transformed/profileinstaller-1.4.0/AndroidManifest.xml:47:25-85
+intent-filter#action:name:androidx.profileinstaller.action.BENCHMARK_OPERATION
+ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /home/vicente/.gradle/caches/8.13/transforms/c2d5729c6e05ffd7a6c1162def367898/transformed/profileinstaller-1.4.0/AndroidManifest.xml:49:13-51:29
+action#androidx.profileinstaller.action.BENCHMARK_OPERATION
+ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /home/vicente/.gradle/caches/8.13/transforms/c2d5729c6e05ffd7a6c1162def367898/transformed/profileinstaller-1.4.0/AndroidManifest.xml:50:17-95
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /home/vicente/.gradle/caches/8.13/transforms/c2d5729c6e05ffd7a6c1162def367898/transformed/profileinstaller-1.4.0/AndroidManifest.xml:50:25-92
+activity#com.google.android.play.core.common.PlayCoreDialogWrapperActivity
+ADDED from [com.google.android.play:core-common:2.0.3] /home/vicente/.gradle/caches/8.13/transforms/b09add0c9cf47f2349aa4e9930d190e3/transformed/core-common-2.0.3/AndroidManifest.xml:14:9-18:65
+	android:stateNotNeeded
+		ADDED from [com.google.android.play:core-common:2.0.3] /home/vicente/.gradle/caches/8.13/transforms/b09add0c9cf47f2349aa4e9930d190e3/transformed/core-common-2.0.3/AndroidManifest.xml:17:13-42
+	android:exported
+		ADDED from [com.google.android.play:core-common:2.0.3] /home/vicente/.gradle/caches/8.13/transforms/b09add0c9cf47f2349aa4e9930d190e3/transformed/core-common-2.0.3/AndroidManifest.xml:16:13-37
+	android:theme
+		ADDED from [com.google.android.play:core-common:2.0.3] /home/vicente/.gradle/caches/8.13/transforms/b09add0c9cf47f2349aa4e9930d190e3/transformed/core-common-2.0.3/AndroidManifest.xml:18:13-62
+	android:name
+		ADDED from [com.google.android.play:core-common:2.0.3] /home/vicente/.gradle/caches/8.13/transforms/b09add0c9cf47f2349aa4e9930d190e3/transformed/core-common-2.0.3/AndroidManifest.xml:15:13-93
