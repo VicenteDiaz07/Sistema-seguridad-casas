@@ -23,11 +23,9 @@ fun ConfigScreen(navController: NavController) {
     val contexto = LocalContext.current
     val prefs = contexto.getSharedPreferences("config", Context.MODE_PRIVATE)
 
-    // 🔹 Cargar valores guardados o valores por defecto
     var modo by remember { mutableStateOf(prefs.getString("modo", "Encendido") ?: "Encendido") }
     var nombreDispositivo by remember { mutableStateOf(prefs.getString("nombre", "Casa Principal") ?: "Casa Principal") }
 
-    // 🔹 La conexión siempre será WiFi (no editable)
     val conexion = "WiFi"
 
     Box(
@@ -60,7 +58,7 @@ fun ConfigScreen(navController: NavController) {
 
                 Spacer(modifier = Modifier.height(24.dp))
 
-                // 🔹 Selector de modo (toca para alternar entre Encendido / Apagado)
+                // 🔹 Selector de modo
                 Text("Modo Automático", fontWeight = FontWeight.Medium)
                 Spacer(modifier = Modifier.height(8.dp))
 
@@ -93,7 +91,6 @@ fun ConfigScreen(navController: NavController) {
 
                 Spacer(modifier = Modifier.height(16.dp))
 
-                // 🔹 Campo editable para el nombre del dispositivo
                 Text("Nombre del Dispositivo", fontWeight = FontWeight.Medium)
                 Spacer(modifier = Modifier.height(8.dp))
                 OutlinedTextField(
@@ -106,7 +103,6 @@ fun ConfigScreen(navController: NavController) {
 
                 Spacer(modifier = Modifier.height(16.dp))
 
-                // 🔹 Conexión fija (solo WiFi)
                 Text("Conexión", fontWeight = FontWeight.Medium)
                 Spacer(modifier = Modifier.height(8.dp))
                 OutlinedTextField(
@@ -120,9 +116,7 @@ fun ConfigScreen(navController: NavController) {
 
                 Spacer(modifier = Modifier.height(24.dp))
 
-                // 🔹 Botones de acción
                 MainButton("Probar Conexión") {
-                    // Aquí podrías probar conexión con el Arduino
                 }
                 Spacer(modifier = Modifier.height(12.dp))
                 MainButton("Guardar Cambios") {
@@ -130,7 +124,7 @@ fun ConfigScreen(navController: NavController) {
                     editor.putString("modo", modo)
                     editor.putString("nombre", nombreDispositivo)
                     editor.apply()
-                    navController.popBackStack() // vuelve al main
+                    navController.popBackStack()
                 }
                 Spacer(modifier = Modifier.height(12.dp))
                 MainButton("Volver") { navController.popBackStack() }

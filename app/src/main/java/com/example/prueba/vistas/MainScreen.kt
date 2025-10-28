@@ -28,7 +28,7 @@ fun MainScreen(navController: NavController) {
     val nombreDispositivo = prefs.getString("nombre", "Casa Principal")
     val modo = prefs.getString("modo", "Encendido")
 
-    // 🔹 Actualizar alerta cada 5 segundos si está en modo "Encendido"
+    // 🔹 Actualizar alerta cada 5 segundos mientras esta encendido"
     LaunchedEffect(modo) {
         while (true) {
             delay(5000)
@@ -73,7 +73,6 @@ fun MainScreen(navController: NavController) {
 
                 Spacer(modifier = Modifier.height(16.dp))
 
-                // 🔹 Mostrar información del dispositivo
                 Text(
                     text = "Dispositivo: $nombreDispositivo",
                     fontSize = 16.sp,
@@ -88,7 +87,6 @@ fun MainScreen(navController: NavController) {
 
                 Spacer(modifier = Modifier.height(24.dp))
 
-                // 🔹 Mostrar UNA sola alerta si está encendido
                 if (modo == "Encendido" && alerta.isNotEmpty()) {
                     AlertCard(texto = alerta)
                 } else {
@@ -113,7 +111,6 @@ fun MainScreen(navController: NavController) {
     }
 }
 
-// 🔹 Alerta visual
 @Composable
 fun AlertCard(texto: String) {
     Box(
@@ -132,7 +129,7 @@ fun AlertCard(texto: String) {
     }
 }
 
-// 🔹 Botón reutilizable
+
 @Composable
 fun MainButton(texto: String, onClick: () -> Unit) {
     Button(
